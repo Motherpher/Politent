@@ -48,6 +48,13 @@ Politent does **not** claim to replace the established models it uses. Its contr
 - [Reference registry](docs/REFERENCES.md)
 - [PostgreSQL/PostGIS core schema](schemas/politent_core_schema.sql)
 
+## Research lineage and report programme
+
+- [Flätan som tovades — archived historical report (2025) and provenance](docs/research/flatan-som-tovades/README.md).
+- [Staged research brief for a new Politent report](docs/research/flatan-som-tovades/RESEARCH_BRIEF.md).
+
+These are research artefacts and a proposed study, not validation of the Politent core or the PLGC development candidate.
+
 ## What is synthetic in Politent?
 
 The following are **Politent synthesis constructs**, not claims that the underlying literature uses these exact names:
