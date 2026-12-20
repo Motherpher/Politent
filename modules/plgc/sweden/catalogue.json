@@ -1,0 +1,4015 @@
+{
+  "version": "3.0.0",
+  "module": "PLGC.SE",
+  "as_of": "2026-12-20",
+  "status": "development candidate; first national-historical working register; coverage and independent audit incomplete",
+  "entities": [
+    {
+      "id": "SE:S",
+      "name": "Socialdemokraterna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1889–",
+      "aliases": [
+        "SAP",
+        "Sveriges socialdemokratiska arbetareparti"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:V",
+      "name": "Vänsterpartiet",
+      "kind": "party",
+      "scope": "national",
+      "period": "1917–",
+      "aliases": [
+        "SSV (1917)",
+        "SKP (1921–1967)",
+        "VPK (1967–1990)"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MP",
+      "name": "Miljöpartiet de gröna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1981–",
+      "aliases": [
+        "Miljöpartiet"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:M",
+      "name": "Moderaterna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1904–",
+      "aliases": [
+        "Allmänna valmansförbundet",
+        "Högerns riksorganisation",
+        "Högerpartiet",
+        "Moderata samlingspartiet"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:C",
+      "name": "Centerpartiet",
+      "kind": "party",
+      "scope": "national",
+      "period": "1910-tal–",
+      "aliases": [
+        "Bondeförbundet",
+        "Landsbygdspartiet Centerpartiet"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:L",
+      "name": "Liberalerna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1934– (rötter 1900–1902)",
+      "aliases": [
+        "Folkpartiet",
+        "Folkpartiet liberalerna"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:KD",
+      "name": "Kristdemokraterna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1964–",
+      "aliases": [
+        "Kristen Demokratisk Samling",
+        "Kristdemokratiska Samhällspartiet",
+        "KDS"
+      ],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SD",
+      "name": "Sverigedemokraterna",
+      "kind": "party",
+      "scope": "national",
+      "period": "1988–",
+      "aliases": [],
+      "relevance": [
+        "R1"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VAL26_FINAL",
+        "SE_SCB_HISTORY"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:HATT",
+      "name": "Hattpartiet / hattarna",
+      "kind": "estate_faction",
+      "scope": "historical",
+      "period": "Frihetstiden; ca 1730-tal–1772",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_ESTATE_HISTORY",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MOSS",
+      "name": "Mösspartiet / mössorna",
+      "kind": "estate_faction",
+      "scope": "historical",
+      "period": "Frihetstiden; ca 1730-tal–1772",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_ESTATE_HISTORY",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:HOV",
+      "name": "Hovpartiet",
+      "kind": "estate_subfaction",
+      "scope": "historical",
+      "period": "Frihetstiden; 1700-tal",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_HOV",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:LANT",
+      "name": "Lantmannapartiet",
+      "kind": "parliamentary_group",
+      "scope": "historical",
+      "period": "1867–1888; återförenat 1895",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_LANT",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:GLANT",
+      "name": "Gamla lantmannapartiet",
+      "kind": "parliamentary_group",
+      "scope": "historical",
+      "period": "1888–1895",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_OLDLANT",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NLANT",
+      "name": "Nya lantmannapartiet",
+      "kind": "parliamentary_group",
+      "scope": "historical",
+      "period": "1888–1895",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_OLDLANT",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NYLIB",
+      "name": "Nyliberala partiet",
+      "kind": "parliamentary_group",
+      "scope": "historical",
+      "period": "1868–1871",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_NYLIB",
+        "SE_CONSTITUTION"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:LIBSAML",
+      "name": "Liberala samlingspartiet",
+      "kind": "parliamentary_group",
+      "scope": "national_historical",
+      "period": "1900–1923",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SCB_HISTORY",
+        "SE_FRISINNADE",
+        "SE_L_NE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:FLAND",
+      "name": "Frisinnade landsföreningen",
+      "kind": "party_organisation",
+      "scope": "national_historical",
+      "period": "1902–1934",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_L_NE",
+        "SE_FRISINNADE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:FRIFOLK",
+      "name": "Frisinnade folkpartiet",
+      "kind": "parliamentary_group",
+      "scope": "national_historical",
+      "period": "1924–1934",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_FRISINNADE",
+        "SE_L_NE",
+        "SE_PARLGOV_PARTIES"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SLP",
+      "name": "Sveriges liberala parti / Liberala riksdagspartiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1923–1934",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_FRISINNADE",
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NATPART",
+      "name": "Första kammarens nationella parti",
+      "kind": "parliamentary_group",
+      "scope": "national_historical",
+      "period": "1912– (historical period, end not verified here)",
+      "aliases": [
+        "NP-AV"
+      ],
+      "relevance": [
+        "R1",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:LBORG",
+      "name": "Lantmanna- och borgarepartiet",
+      "kind": "parliamentary_group",
+      "scope": "national_historical",
+      "period": "1910-tal– (historical group)",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:JRF",
+      "name": "Jordbrukarnas riksförbund",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1915–1921",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SSV21",
+      "name": "Vänstersocialisterna / Sverges socialdemokratiska vänsterparti (1921)",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1921–1920-tal",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SCB_1921",
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SKPH",
+      "name": "Sveriges kommunistiska parti (Höglund)",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1924–1920-tal",
+      "aliases": [
+        "KH",
+        "SKP-H"
+      ],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SP1929",
+      "name": "Sveriges kommunistiska parti (Kilbom) / Socialistiska partiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1929–1940-tal",
+      "aliases": [
+        "SKP-K",
+        "Socialistiska partiet (1934)"
+      ],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SP_NE",
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_STENFELDT"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:VSP1940",
+      "name": "Vänstersocialistiska partiet (1940)",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1940-tal",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "comment": "",
+      "inclusion_status": "discovery_pending"
+    },
+    {
+      "id": "SE:SNF",
+      "name": "Sveriges nationella förbund",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1930–1940-tal (time-bounded evidence)",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SOU1999",
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NSAP",
+      "name": "Nationalsocialistiska arbetarpartiet / Svensk socialistisk samling",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1930–1940-tal",
+      "aliases": [
+        "NSAP",
+        "SSS"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SOU1999",
+        "SE_STENFELDT"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MBS1964",
+      "name": "Medborgerlig samling (1964)",
+      "kind": "electoral_alliance",
+      "scope": "national_historical",
+      "period": "1964 election",
+      "aliases": [
+        "MbS"
+      ],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MITTEN",
+      "name": "Mittenpartierna / mellanpartiernas valkarteller",
+      "kind": "electoral_alliance",
+      "scope": "national_historical",
+      "period": "1964 and 1968 entries",
+      "aliases": [
+        "Mi"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SAML68",
+      "name": "Samling 68",
+      "kind": "electoral_alliance",
+      "scope": "national_historical",
+      "period": "1968 election",
+      "aliases": [],
+      "relevance": [
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_VALHIST"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NYD",
+      "name": "Ny demokrati",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1991–1994 parliamentary period",
+      "aliases": [],
+      "relevance": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SCB_HISTORY",
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_NYD_RESEARCH",
+        "POPULIST_4"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:FRAM",
+      "name": "Framstegspartiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1980-tal, pre-1986 lineage",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SVEP",
+      "name": "Sverigepartiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1986–1987",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_SD_RESEARCH"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SJOBO",
+      "name": "Sjöbopartiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1991 electoral case",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:KFML1967",
+      "name": "Kommunistiska förbundet marxist-leninisterna / SKP (1967-linjen)",
+      "kind": "party_organisation",
+      "scope": "national_historical",
+      "period": "1967– (historical evidence)",
+      "aliases": [
+        "KFML",
+        "SKP (1973)"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_KFML",
+        "SE_APK"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:K",
+      "name": "Kommunistiska partiet",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1970–",
+      "aliases": [
+        "KFML(r)",
+        "KPML(r)"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_KP",
+        "SE_KFML"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:APK",
+      "name": "Arbetarpartiet kommunisterna / Sveriges kommunistiska parti (1995-linjen)",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1977–",
+      "aliases": [
+        "APK",
+        "SKP (1995)"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_APK",
+        "SE_KFML"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:FI",
+      "name": "Feministerna (tidigare Feministiskt initiativ)",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2005–",
+      "aliases": [
+        "Fi",
+        "Feministiskt initiativ",
+        "Feministerna"
+      ],
+      "relevance": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_VAL14",
+        "SE_EP",
+        "SE_FI_2023",
+        "SE_FI_CURRENT",
+        "SE_FI_RENAME",
+        "SE_ENAD"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:PP",
+      "name": "Piratpartiet",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2006–",
+      "aliases": [
+        "PP"
+      ],
+      "relevance": [
+        "R3",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_EP",
+        "SE_PP_PROGRAM"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:JL",
+      "name": "Junilistan",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2004 historical electoral case",
+      "aliases": [
+        "JL"
+      ],
+      "relevance": [
+        "R3",
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_EP",
+        "SE_JL_RESEARCH"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NYANS",
+      "name": "Partiet Nyans",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2022 observed national election",
+      "aliases": [
+        "PNy"
+      ],
+      "relevance": [
+        "R5"
+      ],
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_NYANS_PROGRAM"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:AFS",
+      "name": "Alternativ för Sverige",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2018– (2018–2022 evidence)",
+      "aliases": [
+        "AfS"
+      ],
+      "relevance": [
+        "R4",
+        "R5"
+      ],
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_AFS_SR",
+        "SE_AFS_SVT"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MED",
+      "name": "Medborgerlig Samling (modern organisation)",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2019 programme; 2022 observed election",
+      "aliases": [
+        "MED"
+      ],
+      "relevance": [
+        "R5"
+      ],
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_MED_PROGRAM"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SPI",
+      "name": "Sveriges pensionärers intresseparti",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "1987– (historical registry)",
+      "aliases": [
+        "SPI"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "comment": "",
+      "inclusion_status": "discovery_pending"
+    },
+    {
+      "id": "SE:SARAJEVO",
+      "name": "Sarajevo List (ParlGov; svenskt namn ej verifierat)",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "1995 historical registry",
+      "aliases": [
+        "SJ"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "comment": "",
+      "inclusion_status": "discovery_pending"
+    },
+    {
+      "id": "SE:NMR",
+      "name": "Nordiska motståndsrörelsen (party registration)",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2015–2021 documented party-registration period",
+      "aliases": [
+        "NMR"
+      ],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SOU2021"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:NSP",
+      "name": "Norrbottens sjukvårdsparti",
+      "kind": "party",
+      "scope": "regional",
+      "period": "2018–2022 election evidence",
+      "aliases": [
+        "Sjukvårdspartiet"
+      ],
+      "relevance": [
+        "R6"
+      ],
+      "source_ids": [
+        "SE_NSP"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:KIRUNA",
+      "name": "Kirunapartiet",
+      "kind": "party",
+      "scope": "municipal",
+      "period": "2002 local coalition evidence",
+      "aliases": [],
+      "relevance": [
+        "R6"
+      ],
+      "source_ids": [
+        "SE_KIRUNA"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:GUV",
+      "name": "Guovssonásti",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:JFS",
+      "name": "Jakt- och Fiskesamerna",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:LSS",
+      "name": "Landspartiet Svenska Samer",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:MG",
+      "name": "Mijjen Geajnoe, Mijjan Geäjdnuo, Mijá Gäjnno, Min Geaidnu",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:PSAM",
+      "name": "Partiet Samerna",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SR",
+      "name": "Sámiid Riikkabellodat Samelandspartiet",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:VUV",
+      "name": "Vuovdega-Skogssamerna",
+      "kind": "institutional_list",
+      "scope": "sameting",
+      "period": "2025 valid rerun",
+      "aliases": [],
+      "relevance": [
+        "R7"
+      ],
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:ENAD",
+      "name": "Enad Röst",
+      "kind": "electoral_alliance",
+      "scope": "national_extra_parliamentary",
+      "period": "2026 campaign",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_FI_RENAME",
+        "SE_ENAD"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SNSP",
+      "name": "Svenska nationalsocialistiska partiet (Furugård)",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "1930/31–1936",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SNSP",
+        "SE_SNSP_NE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:ND",
+      "name": "Nationaldemokraterna",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "2001 split; early 2000s evidence",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SVP",
+      "name": "Svenskarnas parti",
+      "kind": "party",
+      "scope": "national_historical",
+      "period": "2014 electoral case",
+      "aliases": [],
+      "relevance": [
+        "R4"
+      ],
+      "source_ids": [
+        "SE_SVP_EXPO"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SKANEP",
+      "name": "Skånepartiet",
+      "kind": "party",
+      "scope": "municipal",
+      "period": "1978 onward; 1985 and early 2000s evidence",
+      "aliases": [],
+      "relevance": [
+        "R4",
+        "R6"
+      ],
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:SKANEV",
+      "name": "Skånes Väl",
+      "kind": "electoral_alliance",
+      "scope": "regional",
+      "period": "1998–2002 regional governing support",
+      "aliases": [],
+      "relevance": [
+        "R4",
+        "R6"
+      ],
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:DEMGBG",
+      "name": "Demokraterna (Göteborg)",
+      "kind": "party",
+      "scope": "municipal",
+      "period": "2018 election case",
+      "aliases": [],
+      "relevance": [
+        "R6"
+      ],
+      "source_ids": [
+        "SE_DEM_GBG"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    },
+    {
+      "id": "SE:RS",
+      "name": "Rättvisepartiet Socialisterna",
+      "kind": "party",
+      "scope": "national_extra_parliamentary",
+      "period": "2006 municipal election case",
+      "aliases": [],
+      "relevance": [
+        "R6"
+      ],
+      "source_ids": [
+        "SE_RS_LULEA",
+        "SE_RS_SR"
+      ],
+      "comment": "",
+      "inclusion_status": "in_scope_candidate"
+    }
+  ],
+  "assessments": [
+    {
+      "entity_id": "SE:S",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Socialdemokrati; demokratisk socialism",
+      "position": "Ekonomisk vänster om mitten, kulturellt nära mitten",
+      "layer_a": {
+        "family": "social_democracy",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_S_IDEO",
+        "SE_S_HISTPROG",
+        "SE_JAN_2019",
+        "SE_SOU29_VOTE1"
+      ],
+      "reason": "CHES ekonomisk 3.68; partifamilj och program talar för rosenröd. Marknadsreform och stöd för aktivitetskrav visar att faktisk praktik måste prövas separat.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:V",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Socialism, feminism och antirasism",
+      "position": "Ekonomisk vänster, kulturellt libertär",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "borderline",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_V_PROGRAM",
+        "POPULIST_4",
+        "SE_APK"
+      ],
+      "reason": "CHES 2024 ekonomisk 1.89; socialistiskt program och familj stöder mörkröd. PopuList anger borderline för populism; ingen extrem-/fascistisk kod.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MP",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Grön ideologi",
+      "position": "Ekologisk huvudprioritering; ekonomisk vänster om mitten",
+      "layer_a": {
+        "family": "green",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_MP_PROGRAM"
+      ],
+      "reason": "CHES miljö 0.1 (miljöskydd framför tillväxt), ekonomisk 3.16, och antaget grönt program. Ekonomisk praktik granskas oberoende.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:M",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Liberal-konservativ / konservativ",
+      "position": "Starkt marknadsorienterad ekonomisk höger",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": [
+          "reformist_right",
+          "market_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_supported",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M",
+        "SE_M_2026",
+        "SE_SOU23",
+        "SE_SOU29",
+        "SE_SOU29_VOTE1"
+      ],
+      "reason": "CHES ekonomisk 7.89. Välfärdspraktiken har både expansiva och begränsande inslag; mörkblå frånvaro av reformism inte visad.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:C",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Agrar härkomst, liberal och decentralistisk identitet",
+      "position": "Marknadshöger ekonomiskt, kulturellt libertär",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "liberal_centre",
+          "right_subtype_unresolved"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_C_HISTORY",
+        "SE_C_PROGRAM_2013",
+        "SE_C_TAX_2026",
+        "SE_SOU29_VOTE1",
+        "SE_SOU29_VOTE6"
+      ],
+      "reason": "CHES ekonomisk 7.84, avreglering 8.53, GAL–TAN 2.95. Silver kontra blå måste prövas; namn är inget bevis.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:L",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Liberal/socialliberal tradition",
+      "position": "Marknadsorienterad höger ekonomiskt, kulturellt nära mitten",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "liberal_centre",
+          "right_subtype_unresolved"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_L_PROGRAM_2025",
+        "SE_L_TAX_2018",
+        "SE_L_TAX_2026",
+        "SE_TIDO_2022",
+        "SE_SOU29_VOTE1"
+      ],
+      "reason": "CHES ekonomisk 7.32, GAL–TAN 4.47. Silver kontra blå måste prövas; regeringspartners bestämmer inte identiteten.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:KD",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Kristdemokrati",
+      "position": "Ekonomisk höger; kulturellt traditionalistisk",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": [
+          "reformist_right",
+          "market_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_KD_PROGRAM",
+        "SE_SOU23",
+        "SE_SOU29",
+        "SE_TIDO_2022"
+      ],
+      "reason": "CHES ekonomisk 7.26, GAL–TAN 7.79. Kristdemokratisk välfärdsreformism prövas, inte antas. Inga diktaturprickar på grund av religiös värdegrund.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SD",
+      "period": "2024–2026 evidence snapshot",
+      "identity": "Deklarerad socialkonservatism/nationalism; självständig radikalhögerklassificering",
+      "position": "Radikalhöger; starkt traditionalistisk, ekonomiskt höger om mitten",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "supported",
+        "RadH": "supported",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE",
+        "SE_PARLGOV_PARTIES",
+        "SE_SD_PROGRAM",
+        "SE_SD_RESEARCH",
+        "POPULIST_4",
+        "SE_TIDO_2022"
+      ],
+      "reason": "PopuList och forskning stöder radikalhöger/populism, CHES GAL–TAN 9.0. ExtH/Fac ej härledda från ursprung eller generell klassifikation; 2026 uppdateras efter datasetperiod.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2026-12-20",
+      "measure_wave": 2024,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:HATT",
+      "period": "Frihetstiden; ca 1730-tal–1772",
+      "identity": "Mercantilist expansion, state subsidies, France-oriented, expansive foreign policy.",
+      "position": "Mercantilist expansion, state subsidies, France-oriented, expansive foreign policy.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_ESTATE_HISTORY",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Ekonomisk interventionism och dåtidens utrikespolitik; modern vänster–höger/färgsättning ej jämförbar.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MOSS",
+      "period": "Frihetstiden; ca 1730-tal–1772",
+      "identity": "Fiscal restraint, relative peace orientation, press/public access reforms (1766).",
+      "position": "Fiscal restraint, relative peace orientation, press/public access reforms (1766).",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_ESTATE_HISTORY",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Budgetrestriktivitet och 1766 års frihetsreformer är olika historiska dimensioner; inte ett modernt liberalt eller högerparti.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:HOV",
+      "period": "Frihetstiden; 1700-tal",
+      "identity": "Court-linked political circle, later scholarship places it within Mössorna.",
+      "position": "Court-linked political circle, later scholarship places it within Mössorna.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_HOV",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Ej eget oberoende mandatparti; separat genealogisk undergrupp och ingen egen färg.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:LANT",
+      "period": "1867–1888; återförenat 1895",
+      "identity": "Agrarian parliamentary interests; coalition/split over tariffs.",
+      "position": "Agrarian parliamentary interests; coalition/split over tariffs.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_LANT",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Agrar intresserepresentation före modern välfärdsstat; no automatic C precursor or blue shade.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:GLANT",
+      "period": "1888–1895",
+      "identity": "Free-trade, relatively more liberal agrarian group.",
+      "position": "Free-trade, relatively more liberal agrarian group.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_OLDLANT",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Historically liberal/free-trade relative to New faction; no common CHES scale.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NLANT",
+      "period": "1888–1895",
+      "identity": "Protectionist agrarian group in tariff dispute, relatively less liberal.",
+      "position": "Protectionist agrarian group in tariff dispute, relatively less liberal.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_OLDLANT",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Historically protectionist; not equivalent to modern radical right or welfare right.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NYLIB",
+      "period": "1868–1871",
+      "identity": "Liberal reform grouping: suffrage, parliamentarism, religious freedom, women's emancipation.",
+      "position": "Liberal reform grouping: suffrage, parliamentarism, religious freedom, women's emancipation.",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_NYLIB",
+        "SE_CONSTITUTION"
+      ],
+      "reason": "Historical liberal family, not contemporary neoliberalism. Modern palette not applied without epoch calibration.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:LIBSAML",
+      "period": "1900–1923",
+      "identity": "Historical liberal parliamentary formation",
+      "position": "Liberal political reform",
+      "layer_a": {
+        "family": "liberal_centre",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SCB_HISTORY",
+        "SE_FRISINNADE",
+        "SE_L_NE"
+      ],
+      "reason": "Historical liberal family mapped cautiously; not extrapolated to current L.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:FLAND",
+      "period": "1902–1934",
+      "identity": "Liberal popular organisation",
+      "position": "Liberal reform tradition",
+      "layer_a": {
+        "family": "liberal_centre",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_L_NE",
+        "SE_FRISINNADE"
+      ],
+      "reason": "Organisation distinct from parliamentary group; no separate seat aggregation.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:FRIFOLK",
+      "period": "1924–1934",
+      "identity": "Frisinnad liberalism",
+      "position": "Prohibition-supporting liberal wing",
+      "layer_a": {
+        "family": "liberal_centre",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_FRISINNADE",
+        "SE_L_NE",
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "Historical liberal lineage; prohibition stance not sole contemporary ideological indicator.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SLP",
+      "period": "1923–1934",
+      "identity": "Liberal anti-prohibition branch",
+      "position": "Liberal party family",
+      "layer_a": {
+        "family": "liberal_centre",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_FRISINNADE",
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "reason": "Different entity from later Folkpartiet before merger.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NATPART",
+      "period": "1912– (historical period, end not verified here)",
+      "identity": "Conservative parliamentary grouping linked to Allmänna valmansförbundet",
+      "position": "Historical conservative right",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ],
+      "reason": "Ordinary right broad candidate, welfare subtype not applicable to early years; not counted in lower chamber with M.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:LBORG",
+      "period": "1910-tal– (historical group)",
+      "identity": "Right parliamentary grouping linked to Allmänna valmansförbundet",
+      "position": "Historical conservative right",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ],
+      "reason": "ParlGov historical name crosswalk; distinct parliamentary role, not separate national electoral count.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:JRF",
+      "period": "1915–1921",
+      "identity": "Agrarian farmers' organisation",
+      "position": "Agrarian interest party, precise direction unresolved",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "outside_palette",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "reason": "Agrarian party family has no independent colour in base scale; do not infer silver or welfare right without policy evidence.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SSV21",
+      "period": "1921–1920-tal",
+      "identity": "Left-socialist splinter",
+      "position": "Socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SCB_1921",
+        "SE_VALHIST"
+      ],
+      "reason": "Separate 1921 list, not V current or S totals.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SKPH",
+      "period": "1924–1920-tal",
+      "identity": "Communist splinter",
+      "position": "Socialist/communist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "reason": "Separate 1924 parliamentary list, not main SKP or later SKP homonyms.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SP1929",
+      "period": "1929–1940-tal",
+      "identity": "Communist/socialist origin; later pronazi/fascist reorientation",
+      "position": "Change from socialist left to fascism",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SP_NE",
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_STENFELDT"
+      ],
+      "reason": "Whole-life classification invalid. See phase records below; transition dating is contested.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "summary_only": true,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SP1929",
+      "period": "1929 to mid-1930s (transition onset disputed)",
+      "identity": "Independent communist/socialist",
+      "position": "Socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SP_NE",
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Communist breakaway followed by socialist name; precise cutoff contested.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 1,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SP1929",
+      "period": "mid-1930s to early 1940s (uncertain boundary)",
+      "identity": "Nominally Socialistiska partiet; increasing pronazi turn",
+      "position": "Mixed/transition towards fascism",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "socialist_left",
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_STENFELDT"
+      ],
+      "reason": "Researchers disagree on threshold (1935–1943); do not arbitrarily choose exact year.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 2,
+      "boundary_uncertain": true,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SP1929",
+      "period": "Late phase by 1943 / after January 1943 in the later historical dating (boundary disputed)",
+      "identity": "Fascist ideological reorientation despite socialist name",
+      "position": "Fascist right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "supported",
+        "Fac": "supported"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_STENFELDT"
+      ],
+      "reason": "Convergent historical scholarship; precision date disputed. ExtH inferred from documented fascist anti-democratic ideology.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 3,
+      "boundary_uncertain": true,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:VSP1940",
+      "period": "1940-tal",
+      "identity": "Left socialist named group",
+      "position": "Specific programme not verified",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "Discovery from ParlGov; do not use name alone as proof; research primary programme.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SNF",
+      "period": "1930–1940-tal (time-bounded evidence)",
+      "identity": "Nationalist formation, later fascism",
+      "position": "Right-nationalist, later fascist",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "right_subtype_unresolved",
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SOU1999",
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Research disputes period of fascisation; separate 1940 phase from earlier parliamentary representation.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "summary_only": true,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SNF",
+      "period": "Autumn 1940 onward (one scholarly dating)",
+      "identity": "Fascist radicalisation",
+      "position": "Fascist right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "supported",
+        "Fac": "supported"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Lena Berggren dating reported by parliamentary volume; not back-projected to pre-1940 parliamentary group.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 2,
+      "boundary_uncertain": true,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NSAP",
+      "period": "1930–1940-tal",
+      "identity": "Explicit national-socialism; later socialist-sounding name",
+      "position": "Fascist right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "supported",
+        "Fac": "supported"
+      },
+      "source_ids": [
+        "SE_SOU1999",
+        "SE_STENFELDT"
+      ],
+      "reason": "Documented national-socialist ideology; party name does not override research. Riksdag 1936 0.6% per SOU, historical relevance.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MBS1964",
+      "period": "1964 election",
+      "identity": "Historical electoral coalition",
+      "position": "Exact member/programme mapping not yet verified",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_VALHIST"
+      ],
+      "reason": "Not the present MED. Keep separate list ID and seats; no double counting member parties.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MITTEN",
+      "period": "1964 and 1968 entries",
+      "identity": "Electoral alliance",
+      "position": "Member-based calculation pending",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "Not interchangeable with any single member party; programme/member mapping needed.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SAML68",
+      "period": "1968 election",
+      "identity": "Historical electoral list",
+      "position": "Member composition and policy not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VALHIST"
+      ],
+      "reason": "1.70% nationally in secondary election index; source-level audit pending.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:V",
+      "period": "1917–1921",
+      "identity": "Sverges socialdemokratiska vänsterparti",
+      "position": "Left-socialist / communist formation",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_APK"
+      ],
+      "reason": "Left split from S; change of name and splits must be separately recorded.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 1,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:V",
+      "period": "1921–1967",
+      "identity": "Sveriges kommunistiska parti",
+      "position": "Communist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_KP",
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Communist party lineage, no inherited current precision code.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 2,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:V",
+      "period": "1967–1990",
+      "identity": "Vänsterpartiet kommunisterna",
+      "position": "Communist/socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_APK",
+        "SE_KFML"
+      ],
+      "reason": "Name period, distinguish defections and changing ideology; no regime overlay.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 3,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SD",
+      "period": "1988–1990s",
+      "identity": "Nationalist/radical-right party with far-right movement origins",
+      "position": "Far-right family; precise subtype contested",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "borderline",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SD_RESEARCH",
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Historical origins and programme evidence; Fac/ExtH cannot be presumed without era-specific democratic/ideological evidence.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 1,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SD",
+      "period": "2001–2025 (coverage of PopuList; not every annual policy checked)",
+      "identity": "Nationalist social conservatism declared",
+      "position": "Populist radical right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "supported",
+        "RadH": "supported",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "POPULIST_4",
+        "SE_SD_RESEARCH",
+        "SE_SD_PROGRAM"
+      ],
+      "reason": "Independent classification and research; code timestamps not extrapolated to 1988.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 2,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:C",
+      "period": "1950-tal (1957 name change)",
+      "identity": "Agrarian and decentralist identity; claimed centre",
+      "position": "Agrarian/centre transition",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "liberal_centre"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_C_HISTORY",
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "Historical centre aspiration; not proof of modern silver.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:C",
+      "period": "2013 programme",
+      "identity": "Liberal market and tax-financed welfare",
+      "position": "Market orientation and shared welfare",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "liberal_centre",
+          "right_subtype_unresolved"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_C_PROGRAM_2013"
+      ],
+      "reason": "Declared and programmatic evidence only; not full welfare audit.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:L",
+      "period": "1934–2015 organisational name period",
+      "identity": "Liberal tradition; Folkpartiet, later Folkpartiet liberalerna",
+      "position": "Liberal lineage (policy varied)",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "liberal_centre",
+          "right_subtype_unresolved"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_L_NE",
+        "SE_L_RENAME",
+        "SE_L_PROGRAM_2025"
+      ],
+      "reason": "Historical identity not a constant colour for 81 years.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NYD",
+      "period": "1991–1994 parliamentary period",
+      "identity": "Economically liberal anti-establishment right-populism",
+      "position": "Right-populist; radical subtype needs verification",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": [
+          "market_right",
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "supported",
+        "RadH": "borderline",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SCB_HISTORY",
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_NYD_RESEARCH",
+        "POPULIST_4"
+      ],
+      "reason": "Riksdag party 1991–94, Pop supported. Market orientation not enough to prove lack of welfare reformism or radical-right subtype.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:FRAM",
+      "period": "1980-tal, pre-1986 lineage",
+      "identity": "Right-populist protest formation",
+      "position": "Right-populist; exact family unresolved",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "borderline",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Part of organisation formed SveP with BSS; do not imply all members moved to SD.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SVEP",
+      "period": "1986–1987",
+      "identity": "Far-right and populist antecedent coalition",
+      "position": "Far-right candidate",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_SD_RESEARCH"
+      ],
+      "reason": "Genealogically relevant to SD; not every constituent inherited and exact subtype needs evidence.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SJOBO",
+      "period": "1991 electoral case",
+      "identity": "Local anti-establishment/migration-focused formation",
+      "position": "Right-populist candidate",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "right_subtype_unresolved",
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "borderline",
+        "RadH": "borderline",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ],
+      "reason": "Contest 1991 national and local significance; verify subtype rather than infer from expulsion.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:KFML1967",
+      "period": "1967– (historical evidence)",
+      "identity": "Marxism-Leninism/Maoism",
+      "position": "Socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_KFML",
+        "SE_APK"
+      ],
+      "reason": "Distinct from V/1921 SKP and APK/1995 SKP.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:K",
+      "period": "1970–",
+      "identity": "Marxist-Leninist lineage",
+      "position": "Socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_KP",
+        "SE_KFML"
+      ],
+      "reason": "Historically sourced ideological family; contemporary full programme and practice audit pending.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:APK",
+      "period": "1977–",
+      "identity": "Marxist-Leninist lineage",
+      "position": "Socialist left",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_APK",
+        "SE_KFML"
+      ],
+      "reason": "Three distinct historical SKP lineages not conflated.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:FI",
+      "period": "2023–2025 programme evidence (accessed 2026)",
+      "identity": "Antiracist, intersectional feminism; independent organising ideology",
+      "position": "Progressive systemic/anti-capitalist left in recent programme",
+      "layer_a": {
+        "family": "socialist_left",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VAL14",
+        "SE_EP",
+        "SE_FI_2023",
+        "SE_FI_CURRENT"
+      ],
+      "reason": "Dark-red policy-family mapping for 2023–2025 evidence, not claim that all feminism is socialism; independent feminist lineage retained. 2014 historic position requires own audit.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "evidence_as_of": "2025 programme / 2026 access",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:FI",
+      "period": "2014 election",
+      "identity": "Feminist party",
+      "position": "Self-described feminist agenda; exact economic subtype for this year not fully verified",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "socialist_left"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VAL14",
+        "SE_EP",
+        "SE_FI_CURRENT"
+      ],
+      "reason": "Do not backcast anticapitalist 2025 self-description to 2014; contemporary programme needed.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "phase_order": 1,
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:PP",
+      "period": "2006– evidence (not uninterrupted assignment)",
+      "identity": "Pirate politics, information and digital rights",
+      "position": "Issue-based libertarian/participatory, economic axis unresolved",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "outside_palette",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_EP",
+        "SE_PP_PROGRAM"
+      ],
+      "reason": "No automatic silver, black or green from digital freedom or decentralism.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:JL",
+      "period": "2004 historical electoral case evidence (not uninterrupted assignment)",
+      "identity": "Cross-ideological EU-critical market-economy list",
+      "position": "Cross-ideological / EU scepticism",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "outside_palette",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_EP",
+        "SE_JL_RESEARCH"
+      ],
+      "reason": "EU scepticism and economic market baseline not sufficient to code as right or populist.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NYANS",
+      "period": "2022 observed national election evidence (not uninterrupted assignment)",
+      "identity": "Minority rights/welfare/pluralism self-description",
+      "position": "Issue/minority representation; mixed axes insufficient independent audit",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_NYANS_PROGRAM"
+      ],
+      "reason": "Religious or minority focus alone neither left nor right; no dictatorship or precision label.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:AFS",
+      "period": "2018– (2018–2022 evidence) evidence (not uninterrupted assignment)",
+      "identity": "Nationalist SD breakaway",
+      "position": "Broad far right; technical radical/extreme/fascist subtype unverified",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "borderline",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_AFS_SR",
+        "SE_AFS_SVT"
+      ],
+      "reason": "Specialist and public reporting support far-right family; generic 'högerextremt' not technical ExtH proof. Need party-time primary and independent direct ideology evidence.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MED",
+      "period": "2019 programme; 2022 observed election evidence (not uninterrupted assignment)",
+      "identity": "Liberal conservatism",
+      "position": "Market-oriented right candidate",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": [
+          "reformist_right",
+          "market_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_VOTE22_STUDY",
+        "SE_MED_PROGRAM"
+      ],
+      "reason": "Official 2019 programme combines liberal economic and conservative cultural outlook; full independent audit and welfare gate pending.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SPI",
+      "period": "1987– (historical registry) evidence (not uninterrupted assignment)",
+      "identity": "Pensioner interest party per party registry",
+      "position": "Interest party; no adequate programme check",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "Discovery only; electoral relevance and programme require primary verification; no inference from pensioner focus.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SARAJEVO",
+      "period": "1995 historical registry evidence (not uninterrupted assignment)",
+      "identity": "Specific electoral list; original spelling to verify",
+      "position": "Unresolved",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ],
+      "reason": "ParlGov list entry; electoral scope and programme need primary verification.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NMR",
+      "period": "2015–2021 documented party-registration period evidence (not uninterrupted assignment)",
+      "identity": "National-socialist movement registered as party",
+      "position": "Fascist extreme right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "supported",
+        "Fac": "supported"
+      },
+      "source_ids": [
+        "SE_SOU2021"
+      ],
+      "reason": "Government inquiry establishes national-socialist character and registration; no inference it remains active or registered in 2026.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:NSP",
+      "period": "2018–2022 election evidence evidence (not uninterrupted assignment)",
+      "identity": "Regional healthcare interest party",
+      "position": "Region-specific issue orientation",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "outside_palette",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_NSP"
+      ],
+      "reason": "34.69% in 2018 and 8.2% in 2022 region election; no national vote or ideology inferred.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:KIRUNA",
+      "period": "2002 local coalition evidence evidence (not uninterrupted assignment)",
+      "identity": "Local party",
+      "position": "Local coalition V/MP; own programme not verified",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "outside_palette",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_KIRUNA"
+      ],
+      "reason": "Local governing relevance; partners do not determine party ideology.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:GUV",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:JFS",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:LSS",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:MG",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:PSAM",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SR",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:VUV",
+      "period": "2025 rerun",
+      "identity": "Sámi institutional list; own identity/programme not audited",
+      "position": "Institution-specific, national axis not established",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "not_comparable",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SAMETING_25"
+      ],
+      "reason": "Observed representation; no national ideology inferred from ethnic/Indigenous representation or list name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "All unassessed precision codes remain unknown; no inference by association.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:ENAD",
+      "period": "2026 campaign",
+      "identity": "Self-described socialist/feminist/antifascist/decolonial alliance",
+      "position": "Left-oriented self-description, practices not yet independently audited",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "socialist_left"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_FI_RENAME",
+        "SE_ENAD"
+      ],
+      "reason": "Electoral alliance is not a new identity for each participant. May be socialist_left candidate; 2026 vote total not yet imported.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SNSP",
+      "period": "1930/31–1936",
+      "identity": "National socialism",
+      "position": "Historically Nazi far right",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "supported",
+        "Fac": "supported"
+      },
+      "source_ids": [
+        "SE_SNSP",
+        "SE_SNSP_NE"
+      ],
+      "reason": "Distinguish from Lindholm's NSAP after split; historical significance independent of votes.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:ND",
+      "period": "2001 split; early 2000s evidence",
+      "identity": "Nationalist split from SD",
+      "position": "Far-right family candidate",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "reason": "Documented split; precise democratic and ideological position must be checked directly, no inheritance from SD.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SVP",
+      "period": "2014 electoral case",
+      "identity": "Self-identity and primary programme not independently checked",
+      "position": "Specialist report classifies as Nazi",
+      "layer_a": {
+        "family": "far_right",
+        "status": "supported_provisional",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SVP_EXPO"
+      ],
+      "reason": "Specialist ideological classification; precise ExtH/Fac audit requires primary and independent historical evidence.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SKANEP",
+      "period": "1978 onward; 1985 and early 2000s evidence",
+      "identity": "Skånsk regionalism, changed agenda",
+      "position": "Historical right-populism, economic/cultural changes",
+      "layer_a": {
+        "family": "right_subtype_unresolved",
+        "status": "unresolved",
+        "candidates": [
+          "reformist_right",
+          "market_right",
+          "far_right"
+        ]
+      },
+      "layer_b": {
+        "Pop": "supported",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "reason": "Pop supported by historical study; radical-right distinction and modern blue shade not established.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:SKANEV",
+      "period": "1998–2002 regional governing support",
+      "identity": "Regional electoral alliance",
+      "position": "Right-populist coalition components; subtype unresolved",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "borderline",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_SKANE"
+      ],
+      "reason": "Governing support documented, not an individual-party or national fill.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:DEMGBG",
+      "period": "2018 election case",
+      "identity": "Local party; self-description pending",
+      "position": "Local electoral importance established; ideology not audited",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": []
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_DEM_GBG"
+      ],
+      "reason": "16.95% in Göteborg, not a national result.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    },
+    {
+      "entity_id": "SE:RS",
+      "period": "2006 municipal election case",
+      "identity": "Socialist name; programme verification pending",
+      "position": "Documented recurring Luleå municipal representation",
+      "layer_a": {
+        "family": "unclassified",
+        "status": "unresolved",
+        "candidates": [
+          "socialist_left"
+        ]
+      },
+      "layer_b": {
+        "Pop": "not_assessed",
+        "RadH": "not_assessed",
+        "ExtH": "not_assessed",
+        "Fac": "not_assessed"
+      },
+      "source_ids": [
+        "SE_RS_LULEA",
+        "SE_RS_SR"
+      ],
+      "reason": "Three Luleå municipal seats independently reported in 2006; ideology not inferred from name.",
+      "review_state": "development_candidate",
+      "genealogy_gate": "review_required",
+      "precision_note": "Not assessed is unknown, not absence.",
+      "record_type": "evidence_snapshot"
+    }
+  ],
+  "lineage": [
+    {
+      "from": "SE:HOV",
+      "to": "SE:MOSS",
+      "relationship": "subfaction_of",
+      "period": "Frihetstiden",
+      "source_ids": [
+        "SE_HOV"
+      ]
+    },
+    {
+      "from": "SE:LANT",
+      "to": "SE:GLANT",
+      "relationship": "split",
+      "period": "1888",
+      "source_ids": [
+        "SE_OLDLANT"
+      ]
+    },
+    {
+      "from": "SE:LANT",
+      "to": "SE:NLANT",
+      "relationship": "split",
+      "period": "1888",
+      "source_ids": [
+        "SE_OLDLANT"
+      ]
+    },
+    {
+      "from": "SE:GLANT",
+      "to": "SE:LANT",
+      "relationship": "recombined",
+      "period": "1895",
+      "source_ids": [
+        "SE_OLDLANT"
+      ]
+    },
+    {
+      "from": "SE:NLANT",
+      "to": "SE:LANT",
+      "relationship": "recombined",
+      "period": "1895",
+      "source_ids": [
+        "SE_OLDLANT"
+      ]
+    },
+    {
+      "from": "SE:LIBSAML",
+      "to": "SE:FRIFOLK",
+      "relationship": "split",
+      "period": "1923–1924",
+      "source_ids": [
+        "SE_FRISINNADE"
+      ]
+    },
+    {
+      "from": "SE:LIBSAML",
+      "to": "SE:SLP",
+      "relationship": "split",
+      "period": "1923–1924",
+      "source_ids": [
+        "SE_FRISINNADE"
+      ]
+    },
+    {
+      "from": "SE:FRIFOLK",
+      "to": "SE:L",
+      "relationship": "merged_lineage",
+      "period": "1934",
+      "source_ids": [
+        "SE_L_NE",
+        "SE_L_PROGRAM_2025"
+      ]
+    },
+    {
+      "from": "SE:SLP",
+      "to": "SE:L",
+      "relationship": "merged_lineage",
+      "period": "1934",
+      "source_ids": [
+        "SE_L_NE",
+        "SE_L_PROGRAM_2025"
+      ]
+    },
+    {
+      "from": "SE:FLAND",
+      "to": "SE:L",
+      "relationship": "organisational_roots",
+      "period": "1902–1934",
+      "source_ids": [
+        "SE_L_NE"
+      ]
+    },
+    {
+      "from": "SE:NATPART",
+      "to": "SE:M",
+      "relationship": "parliamentary_lineage",
+      "period": "1912–",
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ]
+    },
+    {
+      "from": "SE:LBORG",
+      "to": "SE:M",
+      "relationship": "parliamentary_lineage",
+      "period": "1910-tal",
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "PARLGOV_M"
+      ]
+    },
+    {
+      "from": "SE:V",
+      "to": "SE:SSV21",
+      "relationship": "split",
+      "period": "1921",
+      "source_ids": [
+        "SE_PARLGOV_PARTIES",
+        "SE_SCB_1921"
+      ]
+    },
+    {
+      "from": "SE:V",
+      "to": "SE:SKPH",
+      "relationship": "split",
+      "period": "1924",
+      "source_ids": [
+        "SE_PARLGOV_PARTIES"
+      ]
+    },
+    {
+      "from": "SE:V",
+      "to": "SE:SP1929",
+      "relationship": "split",
+      "period": "1929",
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ]
+    },
+    {
+      "from": "SE:FRAM",
+      "to": "SE:SVEP",
+      "relationship": "partial_merger",
+      "period": "1986",
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID"
+      ]
+    },
+    {
+      "from": "SE:SVEP",
+      "to": "SE:SD",
+      "relationship": "historical_genealogical_link",
+      "period": "1987–1988",
+      "source_ids": [
+        "SE_DEMOKRATINS_FRAMTID",
+        "SE_SD_RESEARCH"
+      ]
+    },
+    {
+      "from": "SE:V",
+      "to": "SE:KFML1967",
+      "relationship": "split_context",
+      "period": "1967",
+      "source_ids": [
+        "SE_KFML"
+      ]
+    },
+    {
+      "from": "SE:KFML1967",
+      "to": "SE:K",
+      "relationship": "split",
+      "period": "1970",
+      "source_ids": [
+        "SE_KP"
+      ]
+    },
+    {
+      "from": "SE:V",
+      "to": "SE:APK",
+      "relationship": "split",
+      "period": "1977",
+      "source_ids": [
+        "SE_APK"
+      ]
+    },
+    {
+      "from": "SE:FI",
+      "to": "SE:ENAD",
+      "relationship": "electoral_alliance_participant",
+      "period": "2026",
+      "source_ids": [
+        "SE_FI_RENAME",
+        "SE_ENAD"
+      ]
+    },
+    {
+      "from": "SE:SNSP",
+      "to": "SE:NSAP",
+      "relationship": "split",
+      "period": "1933",
+      "source_ids": [
+        "SE_SNSP",
+        "SE_SNSP_NE"
+      ]
+    },
+    {
+      "from": "SE:SD",
+      "to": "SE:ND",
+      "relationship": "split",
+      "period": "2001",
+      "source_ids": [
+        "SE_SKANE"
+      ]
+    },
+    {
+      "from": "SE:C",
+      "to": "SE:SJOBO",
+      "relationship": "local_organisation_split",
+      "period": "1990",
+      "source_ids": [
+        "SE_SKANE"
+      ]
+    }
+  ],
+  "elections": [
+    {
+      "entity_id": "SE:S",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 28.02,
+      "seats": 99,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:V",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 8.4,
+      "seats": 30,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:MP",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 6.12,
+      "seats": 22,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:M",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 19.85,
+      "seats": 70,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:C",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 7.03,
+      "seats": 25,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:L",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 5.34,
+      "seats": 19,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:KD",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 6.17,
+      "seats": 22,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:SD",
+      "arena": "riksdag",
+      "year": 2026,
+      "share_pct": 17.48,
+      "seats": 62,
+      "source_id": "SE_VAL26_FINAL",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:GUV",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 18.11,
+      "seats": 6,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:JFS",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 38.52,
+      "seats": 12,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:LSS",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 5.78,
+      "seats": 2,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:MG",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 3.14,
+      "seats": 1,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:PSAM",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 3.66,
+      "seats": 1,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:SR",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 24.29,
+      "seats": 7,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:VUV",
+      "arena": "sameting",
+      "year": 2025,
+      "share_pct": 6.49,
+      "seats": 2,
+      "source_id": "SE_SAMETING_25",
+      "notes": "Final rerun 5 October, not annulled May election"
+    },
+    {
+      "entity_id": "SE:FI",
+      "arena": "riksdag",
+      "year": 2014,
+      "share_pct": 3.12,
+      "seats": 0,
+      "source_id": "SE_VAL14",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:FI",
+      "arena": "EP",
+      "year": 2014,
+      "share_pct": 5.49,
+      "seats": 1,
+      "source_id": "SE_EP",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:JL",
+      "arena": "EP",
+      "year": 2004,
+      "share_pct": 14.47,
+      "seats": 3,
+      "source_id": "SE_EP",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:PP",
+      "arena": "EP",
+      "year": 2009,
+      "share_pct": 7.13,
+      "seats": 2,
+      "source_id": "SE_EP",
+      "notes": "Valmyndigheten retrospective total after Lisbon = 2; initial election allocation = 1 (SCB additional seat note).",
+      "seats_initial": 1,
+      "source_ids": [
+        "SE_EP",
+        "SE_EP_SCB"
+      ]
+    },
+    {
+      "entity_id": "SE:NYANS",
+      "arena": "riksdag",
+      "year": 2022,
+      "share_pct": 0.44,
+      "seats": 0,
+      "source_id": "SE_VOTE22_STUDY",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:AFS",
+      "arena": "riksdag",
+      "year": 2022,
+      "share_pct": 0.26,
+      "seats": 0,
+      "source_id": "SE_VOTE22_STUDY",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:MED",
+      "arena": "riksdag",
+      "year": 2022,
+      "share_pct": 0.2,
+      "seats": 0,
+      "source_id": "SE_VOTE22_STUDY",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:PP",
+      "arena": "riksdag",
+      "year": 2022,
+      "share_pct": 0.14,
+      "seats": 0,
+      "source_id": "SE_VOTE22_STUDY",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:NSP",
+      "arena": "region_norrbotten",
+      "year": 2018,
+      "share_pct": 34.69,
+      "seats": null,
+      "source_id": "SE_NSP",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:NSP",
+      "arena": "region_norrbotten",
+      "year": 2022,
+      "share_pct": 8.2,
+      "seats": null,
+      "source_id": "SE_NSP",
+      "notes": ""
+    },
+    {
+      "entity_id": "SE:DEMGBG",
+      "arena": "municipal_goteborg",
+      "year": 2018,
+      "share_pct": 16.95,
+      "seats": null,
+      "source_id": "SE_DEM_GBG",
+      "notes": "Final votes, seats not imported."
+    },
+    {
+      "entity_id": "SE:RS",
+      "arena": "municipal_lulea",
+      "year": 2006,
+      "share_pct": null,
+      "seats": 3,
+      "source_id": "SE_RS_SR",
+      "notes": "Contemporary independent reporting; final official vote record pending; election-night data not treated as final."
+    }
+  ],
+  "expert_positions": [
+    {
+      "entity_id": "SE:V",
+      "ches_country": 16,
+      "ches_party_id": 1601,
+      "ches_family": 6,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 1.5789474,
+        "lrecon": 1.8947369,
+        "galtan": 2.4210527,
+        "spendvtax": 0.5,
+        "deregulation": 0.86666667,
+        "redistribution": 1.3684211,
+        "environment": 1.4,
+        "environment_salience": 7.4000001,
+        "immigrate_policy": 3.0526316,
+        "nationalism": 2.0999999,
+        "judicial_independence": 2.5,
+        "people_v_elite": 3.9166667,
+        "anti_elite_salience": 5.5
+      }
+    },
+    {
+      "entity_id": "SE:S",
+      "ches_country": 16,
+      "ches_party_id": 1602,
+      "ches_family": 5,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 3.7368422,
+        "lrecon": 3.6842105,
+        "galtan": 4.7368422,
+        "spendvtax": 2.5,
+        "deregulation": 3.6666667,
+        "redistribution": 3,
+        "environment": 3.7,
+        "environment_salience": 5.3000002,
+        "immigrate_policy": 6.9473686,
+        "nationalism": 4.5,
+        "judicial_independence": 1.125,
+        "people_v_elite": 0.91666669,
+        "anti_elite_salience": 2.6666667
+      }
+    },
+    {
+      "entity_id": "SE:C",
+      "ches_country": 16,
+      "ches_party_id": 1603,
+      "ches_family": 11,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 5.9473686,
+        "lrecon": 7.8421054,
+        "galtan": 2.9473684,
+        "spendvtax": 7.5,
+        "deregulation": 8.5333338,
+        "redistribution": 6.5789475,
+        "environment": 2.5,
+        "environment_salience": 7.5,
+        "immigrate_policy": 3.4210527,
+        "nationalism": 2.9000001,
+        "judicial_independence": 1,
+        "people_v_elite": 2.5454545,
+        "anti_elite_salience": 2.1666667
+      }
+    },
+    {
+      "entity_id": "SE:L",
+      "ches_country": 16,
+      "ches_party_id": 1604,
+      "ches_family": 3,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 6.7368422,
+        "lrecon": 7.3157897,
+        "galtan": 4.4736843,
+        "spendvtax": 6.75,
+        "deregulation": 7.3333335,
+        "redistribution": 6.2631578,
+        "environment": 6.1999998,
+        "environment_salience": 4.9000001,
+        "immigrate_policy": 6.7894735,
+        "nationalism": 3.9000001,
+        "judicial_independence": 1.125,
+        "people_v_elite": 1.3636364,
+        "anti_elite_salience": 2.1666667
+      }
+    },
+    {
+      "entity_id": "SE:M",
+      "ches_country": 16,
+      "ches_party_id": 1605,
+      "ches_family": 2,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 7.5789475,
+        "lrecon": 7.8947368,
+        "galtan": 6.4736843,
+        "spendvtax": 8,
+        "deregulation": 8.2666664,
+        "redistribution": 7.3157897,
+        "environment": 7.5999999,
+        "environment_salience": 3.5999999,
+        "immigrate_policy": 8.4736843,
+        "nationalism": 7.0999999,
+        "judicial_independence": 1.125,
+        "people_v_elite": 0.91666669,
+        "anti_elite_salience": 2.3333333
+      }
+    },
+    {
+      "entity_id": "SE:KD",
+      "ches_country": 16,
+      "ches_party_id": 1606,
+      "ches_family": 4,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 8,
+        "lrecon": 7.2631578,
+        "galtan": 7.7894735,
+        "spendvtax": 6.5,
+        "deregulation": 6.8000002,
+        "redistribution": 6.5789475,
+        "environment": 7.4000001,
+        "environment_salience": 3.7,
+        "immigrate_policy": 8.2631578,
+        "nationalism": 7.1999998,
+        "judicial_independence": 2.125,
+        "people_v_elite": 2.2727273,
+        "anti_elite_salience": 3.8333333
+      }
+    },
+    {
+      "entity_id": "SE:MP",
+      "ches_country": 16,
+      "ches_party_id": 1607,
+      "ches_family": 7,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 2.7368422,
+        "lrecon": 3.1578948,
+        "galtan": 1.9473684,
+        "spendvtax": 2.75,
+        "deregulation": 3.4666667,
+        "redistribution": 2.8947368,
+        "environment": 0.1,
+        "environment_salience": 9.8000002,
+        "immigrate_policy": 2.1578948,
+        "nationalism": 1.7,
+        "judicial_independence": 1,
+        "people_v_elite": 5.6666665,
+        "anti_elite_salience": 2.6666667
+      }
+    },
+    {
+      "entity_id": "SE:SD",
+      "ches_country": 16,
+      "ches_party_id": 1610,
+      "ches_family": 1,
+      "wave": 2024,
+      "electionyear": 2022,
+      "measure_type": "expert_estimate",
+      "source_id": "CHES_2024_DATA",
+      "metrics": {
+        "lrgen": 8.5263157,
+        "lrecon": 6.3157897,
+        "galtan": 9,
+        "spendvtax": 5.5,
+        "deregulation": 4.5714288,
+        "redistribution": 5.3684211,
+        "environment": 9,
+        "environment_salience": 4.5999999,
+        "immigrate_policy": 9.9473686,
+        "nationalism": 9.5,
+        "judicial_independence": 4.5,
+        "people_v_elite": 5.3333335,
+        "anti_elite_salience": 8
+      }
+    }
+  ],
+  "missing_data": {
+    "all_2026_minor_party_rows": "Official published summary aggregates others; detailed raw data not imported",
+    "elections_1911_2026": "Reconcile all primary SCB/Valmyndigheten historical records; discovery index screened, no complete time series stored",
+    "older_factions": "Historical formations selected; further archival coverage 1772–1866 and 1867–1911 required",
+    "subnational": "Illustrative material cases; no nationwide 290 municipality/21 region sweep",
+    "minor_parties": "Additional historically important parties pending source-grounded inclusion; do not treat lack of record as no relevance",
+    "sameting": "All seven final 2025 election lists registered; programmes not independently audited",
+    "screening_queue": [
+      "Centrumdemokraterna",
+      "Det Nya Partiet",
+      "Djurens parti",
+      "Nationalistiska rörelser without independent election participation",
+      "Vägvalet",
+      "local and regional parties after 2000",
+      "other historic parliamentary groupings before universal suffrage"
+    ]
+  },
+  "relevance_rules": {
+    "R1": "National parliamentary representation at any time (both chambers, identify chamber separately).",
+    "R2": "At least 1% in one national election (a selection rule, not a legal threshold).",
+    "R3": "Elected to European Parliament as a Swedish list.",
+    "R4": "Independent documented historical significance or a material link to a party-system lineage; discovery-only records flagged.",
+    "R5": "Top three non-parliamentary parties in each contemporary general election; 2022 checked, other years pending.",
+    "R6": "Documented subnational governing role, at least 10% in one municipal or regional election, or comparable documented party-system significance such as recurrent municipal representation.",
+    "R7": "Elected list in the Sami Parliament, separately indexed, not national parliament."
+  }
+}

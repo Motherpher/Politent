@@ -48,6 +48,10 @@ Politent does **not** claim to replace the established models it uses. Its contr
 - [Reference registry](docs/REFERENCES.md)
 - [PostgreSQL/PostGIS core schema](schemas/politent_core_schema.sql)
 
+## Optional development modules
+
+- [Political Landscape & Governance Classification (PLGC) v3.0 — development candidate](modules/plgc/README.md): party, government and temporal classification; evidence-grounded rulebook, historical genealogy and [Swedish party register](modules/plgc/sweden/README.md). Not a canonical release.
+
 ## What is synthetic in Politent?
 
 The following are **Politent synthesis constructs**, not claims that the underlying literature uses these exact names:

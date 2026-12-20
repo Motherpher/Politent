@@ -1,0 +1,121 @@
+{
+  "module": "PLGC",
+  "version": "2.0.0",
+  "status": "development_candidate",
+  "semantics": "Original descriptive nominal palette. Not an internationally validated colour standard or ordinal scale.",
+  "party_families": {
+    "anarchism": {
+      "hex": "#161616",
+      "label": "Anarchism"
+    },
+    "socialist_left": {
+      "hex": "#941B32",
+      "label": "Socialist left"
+    },
+    "social_democracy": {
+      "hex": "#D94E70",
+      "label": "Social democracy"
+    },
+    "green": {
+      "hex": "#398B5D",
+      "label": "Ecological / green politics"
+    },
+    "liberal_centre": {
+      "hex": "#BCC5CF",
+      "label": "Liberal centre (including centre-liberal parties with market-oriented policies)"
+    },
+    "reformist_right": {
+      "hex": "#326AA5",
+      "label": "Traditional right with substantive welfare reformism"
+    },
+    "market_right": {
+      "hex": "#142D50",
+      "label": "Neocapitalist / market right without substantive welfare reformism (strict evidence gate)"
+    },
+    "far_right": {
+      "hex": "#4B281B",
+      "label": "Radical/extreme/fascist right family; Layer B determines subtype"
+    },
+    "right_subtype_unresolved": {
+      "hex": null,
+      "label": "Right established; welfare subtype unresolved (no final fill; render missing/uncertainty explicitly)"
+    }
+  },
+  "composites": {
+    "centre_green": {
+      "base": "#9064B4",
+      "pattern": "solid",
+      "label": "Centre–green coalition only"
+    },
+    "right_led_brown": {
+      "base_family": [
+        "reformist_right",
+        "market_right",
+        "right_subtype_unresolved"
+      ],
+      "stripe": "#67402B",
+      "pattern": "diagonal",
+      "angle_degrees": 45
+    },
+    "brown_led_right": {
+      "base": "#67402B",
+      "stripe_family": [
+        "reformist_right",
+        "market_right",
+        "right_subtype_unresolved"
+      ],
+      "pattern": "vertical",
+      "angle_degrees": 90
+    },
+    "cross_bloc": {
+      "pattern": "horizontal_bands",
+      "label": "Leader family base plus other participating families; band widths symbolic"
+    }
+  },
+  "regime_overlays": {
+    "right_dictatorship": {
+      "base": "#FFFFFF",
+      "dot": "#142D50",
+      "pattern": "dots"
+    },
+    "left_dictatorship": {
+      "base": "#FFFFFF",
+      "dot": "#941B32",
+      "pattern": "dots"
+    },
+    "unknown_dictatorship": {
+      "pattern": "unclassified",
+      "label": "Orientation not established; no invented colour"
+    }
+  },
+  "precision_codes": {
+    "Pop": "Populist ideology; cross-cutting, not a radicalisation stage",
+    "RadH": "Radical right: nativism and authoritarianism, with opposition to liberal-democratic constraints; electoral democracy not necessarily rejected.",
+    "ExtH": "Extreme right: rejection of democracy itself, not merely a restrictive policy position.",
+    "Fac": "Fascism: a distinct ideology of revolutionary regenerative ultranationalism, not inferred from other codes."
+  },
+  "code_status": [
+    "supported",
+    "borderline",
+    "not_assessed",
+    "not_supported"
+  ],
+  "family_status": [
+    "provisional",
+    "reviewed",
+    "unclassified",
+    "unresolved"
+  ],
+  "government_status": [
+    "incumbent",
+    "caretaker",
+    "unformed",
+    "unknown"
+  ],
+  "member_roles": [
+    "cabinet",
+    "support",
+    "opposition",
+    "unknown"
+  ]
+}
