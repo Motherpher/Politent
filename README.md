@@ -50,7 +50,7 @@ Politent does **not** claim to replace the established models it uses. Its contr
 
 ## Optional development modules
 
-- [Political Landscape & Governance Classification (PLGC) v2.0 — development candidate](modules/plgc/README.md): party, government and temporal classification; evidence-grounded rulebook and first calibration. Not a canonical release.
+- [Political Landscape & Governance Classification (PLGC) v3.0 — development candidate](modules/plgc/README.md): party, government and temporal classification; evidence-grounded rulebook, historical genealogy and [Swedish party register](modules/plgc/sweden/README.md). Not a canonical release.
 
 ## What is synthetic in Politent?
 
