@@ -6,6 +6,10 @@ Classify a time-indexed **party** first; then assemble the **legislature** and *
 
 Distinguish observations (official seats, cabinet list, parliamentary decision), estimates (CHES expert positions), authored or coded policy claims (party manifestos), model judgements (families, subtype, precision), and effects (evaluations or measured outcomes). Date each source and record measured period separately from access date. Do not silently fill missing values. Use source registry keys. (Döring et al., n.d.; Rovny et al., 2025).
 
+## 1a. Genealogical security gate
+
+Before a final Layer A or B assignment, trigger PLGC.GSA on uncertain, contradictory, stale, or changed party evidence. Preserve separate party origin, internal self-description, external position and actual political practice; see [Genealogical Security Audit](GENEALOGICAL_GATE.md) for activation, decision, dated counterevidence and C/L cases. Party name is metadata, not a classification input. This is a pre-classification gate, not a third visual layer. (Mair and Mudde, 1998; Harmel and Janda, 1994; Collier, 2011.)
+
 ## 2. Layer A — base party classification
 
 | Family | Rule (model-specific operationalisation) | Established anchor |
@@ -62,7 +66,7 @@ Assign each party a role: cabinet, documented regular parliamentary support, opp
 | Mixed horizontal bands | Other documented mixed configurations; leader family as base and family list as bands (categorical, not proportional). |
 | Unresolved | Unknown leader, unknown support role/family materially affecting result; missing fill if uncertain. |
 
-Patterns do not assert identical ideology or assign a code to every cabinet party. Codes on a government cell are derived from supported participating-party codes with role and party attribution; do not aggregate opposition codes. If the leader's broad right is known but its shade is unresolved, style may still be resolved (blue/brown) while base hex remains null/candidate shades. Do not invent a third shade. Provisional inputs yield provisional derived outputs.
+Patterns do not assert identical ideology or assign a code to every cabinet party. Codes on a government cell are derived from supported participating-party codes with role and party attribution; do not aggregate opposition codes. If participants have unresolved candidate colours, retain a style only if invariant across every plausible mapping; mark unsettled participants and provisional result. If the leader's broad right is known but its shade is unresolved, style may still be resolved (blue/brown) while base hex remains null/candidate shades. Do not invent a third shade. Provisional inputs yield provisional derived outputs.
 
 ## 6. Regime overlay
 

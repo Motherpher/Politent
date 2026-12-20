@@ -39,7 +39,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:PS",
@@ -64,7 +70,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:VOORUIT",
@@ -89,7 +101,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:ECOLO",
@@ -114,7 +132,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:GROEN",
@@ -139,7 +163,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:DEFI",
@@ -164,7 +194,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:LE",
@@ -189,7 +225,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:OPEN-VLD",
@@ -214,7 +256,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:CDV",
@@ -239,7 +287,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:MR",
@@ -265,7 +319,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:NVA",
@@ -292,7 +352,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "BE:VB",
@@ -318,7 +384,13 @@
             "BE_CABINET_2025",
             "BE_CARETAKER_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         }
       ],
       "government": {
@@ -381,7 +453,13 @@
             "HU_ELECTION_2026",
             "HU_TISZA_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "HU:KDNP",
@@ -407,7 +485,13 @@
             "HU_ELECTION_2026",
             "HU_TISZA_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "HU:FIDESZ",
@@ -433,7 +517,13 @@
             "HU_ELECTION_2026",
             "HU_TISZA_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "HU:MHM",
@@ -459,7 +549,13 @@
             "HU_ELECTION_2026",
             "HU_TISZA_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         }
       ],
       "government": {
@@ -521,7 +617,13 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "SE:S",
@@ -546,7 +648,13 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "SE:MP",
@@ -571,15 +679,25 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "SE:C",
           "name": "Centerpartiet",
           "seats": 25,
           "layer_a": {
-            "family": "liberal_centre",
-            "status": "provisional"
+            "family": "unclassified",
+            "status": "unresolved",
+            "candidates": [
+              "liberal_centre",
+              "right_subtype_unresolved"
+            ]
           },
           "layer_b": {
             "Pop": "not_assessed",
@@ -589,22 +707,43 @@
           },
           "role": "cabinet",
           "source_ids": [
-            "SE_PARTIES_2026"
+            "SE_PARTIES_2026",
+            "SE_C_HISTORY",
+            "SE_C_PROGRAM_2013",
+            "SE_JAN_2019",
+            "SE_SOU29_VOTE1",
+            "SE_SOU29_VOTE6",
+            "SE_C_TAX_2026",
+            "CHES_CODE",
+            "CHES_2024_DATA",
+            "MAIR_MUDDE_1998"
           ],
-          "notes": "Centre-liberal family; strongly market-oriented economic policy is a separate dimension.",
+          "notes": "Economic market-right orientation supported by CHES 2024; declared/historical identity and cultural position differ. Definitive silver versus blue withheld pending full genealogical review.",
           "role_source_ids": [
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "historical_name_vs_current_economic_position",
+              "cross_dimension_conflict",
+              "incomplete_historical_data_and_welfare_audit"
+            ]
+          }
         },
         {
           "party_id": "SE:L",
           "name": "Liberalerna",
           "seats": 19,
           "layer_a": {
-            "family": "liberal_centre",
-            "status": "provisional"
+            "family": "unclassified",
+            "status": "unresolved",
+            "candidates": [
+              "liberal_centre",
+              "right_subtype_unresolved"
+            ]
           },
           "layer_b": {
             "Pop": "not_assessed",
@@ -614,14 +753,34 @@
           },
           "role": "cabinet",
           "source_ids": [
-            "SE_PARTIES_2026"
+            "SE_PARTIES_2026",
+            "SE_L_RENAME",
+            "SE_L_PROGRAM_2025",
+            "SE_JAN_2019",
+            "SE_TIDO_2022",
+            "SE_SOU29_VOTE1",
+            "SE_SOU29_VOTE6",
+            "SE_L_TAX_2018",
+            "SE_L_TAX_2026",
+            "CHES_CODE",
+            "CHES_2024_DATA",
+            "MAIR_MUDDE_1998"
           ],
-          "notes": "",
+          "notes": "Economic market-right orientation supported by CHES 2024; declared/historical identity and cultural position differ. Definitive silver versus blue withheld pending full genealogical review.",
           "role_source_ids": [
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "self_description_vs_right_position",
+              "cross_dimension_conflict",
+              "government_alignment_change",
+              "incomplete_historical_data_and_welfare_audit"
+            ]
+          }
         },
         {
           "party_id": "SE:KD",
@@ -646,7 +805,13 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         },
         {
           "party_id": "SE:M",
@@ -684,7 +849,13 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "unresolved_welfare_subtype"
+            ]
+          }
         },
         {
           "party_id": "SE:SD",
@@ -710,7 +881,13 @@
             "SE_CABINET_2026",
             "SE_PROGRAMME_2026"
           ],
-          "assessed_as_of": "2026-12-20"
+          "assessed_as_of": "2026-12-20",
+          "genealogy_gate": {
+            "status": "review_required",
+            "trigger_reasons": [
+              "provisional_classification"
+            ]
+          }
         }
       ],
       "government": {

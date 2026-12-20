@@ -57,10 +57,28 @@ class TestPLGC(unittest.TestCase):
         self.assertEqual(regime_overlay("closed_autocracy", None), "unknown_dictatorship")
         self.assertEqual(regime_overlay("electoral_autocracy", "right"), "right_dictatorship")
         self.assertEqual(regime_overlay("closed_autocracy", "left"), "left_dictatorship")
+    def test_genealogy_unresolved_c_l_invariant(self):
+        r = derive(self.se)
+        self.assertEqual(r["possible_styles"], ["right_led_brown"])
+        self.assertEqual({p["party_id"] for p in r["unresolved_participants"]}, {"SE:C","SE:L","SE:M"})
+        for party in self.se["parties"]:
+            if party["party_id"] in {"SE:C","SE:L"}:
+                self.assertEqual(party["layer_a"]["family"], "unclassified")
+    def test_genealogy_unknown_leader_noninvariant(self):
+        self.se["government"]["lead_party_id"] = "SE:C"
+        r = derive(self.se)
+        self.assertEqual(r["style"], "unresolved")
+        self.assertGreater(len(r["possible_styles"]), 1)
+    def test_genealogy_gate_blocks_reviewed(self):
+        party = next(p for p in self.se["parties"] if p["party_id"] == "SE:C")
+        party["layer_a"]["status"] = "reviewed"
+        with self.assertRaises(ValueError):
+            derive(self.se)
     def test_purple_exactly_centre_green(self):
         for p in self.se["parties"]:
             p["role"] = "cabinet" if p["party_id"] in {"SE:C","SE:MP"} else "opposition"
         self.se["government"]["lead_party_id"] = "SE:C"
+        next(p for p in self.se["parties"] if p["party_id"] == "SE:C")["layer_a"] = {"family":"liberal_centre","status":"provisional"}
         self.assertEqual(derive(self.se)["style"], "centre_green")
 
 if __name__ == "__main__":

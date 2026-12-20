@@ -1,0 +1,141 @@
+{
+  "module": "PLGC.GSA",
+  "framework_version": "2.0.0",
+  "assessed_as_of": "2026-12-20",
+  "status": "partial_genealogy_audit",
+  "source_ids": [
+    "CHES_2024_DATA",
+    "CHES_CODE",
+    "MAIR_MUDDE_1998",
+    "HARMEL_JANDA_1994",
+    "COLLIER_2011"
+  ],
+  "survey_wave": 2024,
+  "metrics": {
+    "C": {
+      "ches_party_id": 1603,
+      "ches_family": 11,
+      "metrics": {
+        "lrgen": 5.9473686,
+        "lrecon": 7.8421054,
+        "spendvtax": 7.5,
+        "deregulation": 8.5333338,
+        "redistribution": 6.5789475,
+        "galtan": 2.9473684,
+        "immigrate_policy": 3.4210527,
+        "judicial_independence": 1,
+        "people_v_elite": 2.5454545,
+        "anti_elite_salience": 2.1666667
+      }
+    },
+    "L": {
+      "ches_party_id": 1604,
+      "ches_family": 3,
+      "metrics": {
+        "lrgen": 6.7368422,
+        "lrecon": 7.3157897,
+        "spendvtax": 6.75,
+        "deregulation": 7.3333335,
+        "redistribution": 6.2631578,
+        "galtan": 4.4736843,
+        "immigrate_policy": 6.7894735,
+        "judicial_independence": 1.125,
+        "people_v_elite": 1.3636364,
+        "anti_elite_salience": 2.1666667
+      }
+    },
+    "M": {
+      "ches_party_id": 1605,
+      "ches_family": 2,
+      "metrics": {
+        "lrgen": 7.5789475,
+        "lrecon": 7.8947368,
+        "spendvtax": 8,
+        "deregulation": 8.2666664,
+        "redistribution": 7.3157897,
+        "galtan": 6.4736843,
+        "immigrate_policy": 8.4736843,
+        "judicial_independence": 1.125,
+        "people_v_elite": 0.91666669,
+        "anti_elite_salience": 2.3333333
+      }
+    }
+  },
+  "records": [
+    {
+      "party_id": "SE:C",
+      "gate_status": "review_required",
+      "trigger_reasons": [
+        "historical_name_vs_current_economic_position",
+        "cross_dimension_conflict",
+        "incomplete_historical_data_and_welfare_audit"
+      ],
+      "origin": "agrarian / Bondeförbundet",
+      "self_description_sources": [
+        "SE_C_HISTORY",
+        "SE_C_PROGRAM_2013"
+      ],
+      "economic_orientation": "market-oriented right on CHES economic axis",
+      "cultural_orientation": "libertarian relative to midpoint",
+      "practice_sources": [
+        "SE_JAN_2019",
+        "SE_SOU29_VOTE1",
+        "SE_SOU29_VOTE6"
+      ],
+      "programme_sources": [
+        "SE_C_PROGRAM_2013",
+        "SE_C_TAX_2026"
+      ],
+      "current_family_candidates": [
+        "liberal_centre",
+        "right_subtype_unresolved"
+      ],
+      "resolved_family": null,
+      "missing": [
+        "complete historic CHES series",
+        "contemporaneous adopted programmes by period",
+        "welfare-domain baseline and practice audit",
+        "independent review"
+      ]
+    },
+    {
+      "party_id": "SE:L",
+      "gate_status": "review_required",
+      "trigger_reasons": [
+        "self_description_vs_right_position",
+        "cross_dimension_conflict",
+        "government_alignment_change",
+        "incomplete_historical_data_and_welfare_audit"
+      ],
+      "origin": "liberal / Folkpartiet",
+      "self_description_sources": [
+        "SE_L_RENAME",
+        "SE_L_PROGRAM_2025"
+      ],
+      "economic_orientation": "market-oriented right on CHES economic axis",
+      "cultural_orientation": "near midpoint, mildly libertarian",
+      "practice_sources": [
+        "SE_JAN_2019",
+        "SE_TIDO_2022",
+        "SE_SOU29_VOTE1",
+        "SE_SOU29_VOTE6"
+      ],
+      "programme_sources": [
+        "SE_L_TAX_2018",
+        "SE_L_PROGRAM_2025",
+        "SE_L_TAX_2026"
+      ],
+      "current_family_candidates": [
+        "liberal_centre",
+        "right_subtype_unresolved"
+      ],
+      "resolved_family": null,
+      "missing": [
+        "complete historic CHES series",
+        "contemporaneous adopted programmes by period",
+        "welfare-domain baseline and practice audit",
+        "independent review"
+      ]
+    }
+  ]
+}

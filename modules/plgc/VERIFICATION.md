@@ -5,6 +5,7 @@
 | Component | Recognised basis (source IDs) | What is verified | What remains to validate |
 |---|---|---|---|
 | Entity and temporal keys | PARLGOV_CODE; CHES_2024_DATA | Stable party and cabinet/election concepts; source-specific IDs | Crosswalk all countries, splits and mergers |
+| Genealogical gate | MAIR_MUDDE_1998; HARMEL_JANDA_1994; COLLIER_2011; CHES_CODE; MARPOR_MANUAL | Established origins/ideology distinction and temporal party-change research; PLGC gate is an adaptation | Full historical trajectories and independent reviewer, validate C/L candidates; no inference from name, partner or one axis |
 | Anarchism | ANARCHISM_SEP | Distinct theory of state legitimacy | Applicability and inter-coder coding |
 | Socialist, social democratic, green, liberal, Christian-democratic, conservative party families | PARLGOV_CODE; CHES_CODE; MARPOR_MANUAL | Established family taxonomy and independent dimensions; family coding not historical trajectory | Map additional families; time-specific classification |
 | Economic/cultural axes | CHES_ARTICLE; CHES_CODE; CHES_2024_DATA | Variable anchors and reproducible M observation | Expert sample uncertainty; cross-wave harmonisation |
@@ -32,4 +33,6 @@ The three-country fixture tests transformation logic only. It is not a represent
 
 ## Technical check
 
-Local Python standard-library execution on the staged files, 20 December 2026: all 12 unit tests passed (including the three fixture output assertions). This validates code behaviour only, not the empirical input classifications, external links or final publication eligibility.
+Local Python standard-library execution on the staged files, 20 December 2026: all 12 initial unit tests passed (including the three fixture output assertions). This validates code behaviour only, not the empirical input classifications, external links or final publication eligibility.
+
+Genealogical gate extension: 15/15 local standard-library tests passed, including three additional tests for unresolved participants, an ambiguous leader, and refusal to mark an unresolved genealogy as reviewed. This does not establish empirical accuracy.

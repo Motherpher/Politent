@@ -61,6 +61,9 @@ def validate(s):
         require(p["role"] in PALETTE["member_roles"], "Invalid role")
         require(p["layer_a"]["family"] in set(PALETTE["party_families"]) | {"unclassified"}, "Invalid family")
         require(p["layer_a"]["status"] in PALETTE["family_status"], "Invalid family status")
+        require(all(c in PALETTE["party_families"] for c in p["layer_a"].get("candidates", [])), "Invalid candidate family")
+        if p.get("genealogy_gate", {}).get("status") in {"review_required", "unresolved_after_review"}:
+            require(p["layer_a"]["status"] != "reviewed", "Genealogy gate prevents final reviewed label")
         require(set(p["layer_b"]) == CODES, "Incomplete code states")
         require(all(v in PALETTE["code_status"] for v in p["layer_b"].values()), "Invalid code state")
         require(p["assessed_as_of"] <= s["as_of"], "Future party assessment")
@@ -69,6 +72,36 @@ def validate(s):
     g = s["government"]
     if g["status"] in {"incumbent", "caretaker"}:
         require(g["start"] <= g["status_since"] <= s["as_of"], "Invalid cabinet dates")
+
+def family_options(p):
+    family = p["layer_a"]["family"]
+    if family == "unclassified":
+        return p["layer_a"].get("candidates") or ["unclassified"]
+    return [family]
+
+def style_for(base, families):
+    if base == "unclassified" or "unclassified" in families:
+        return "unresolved", base
+    if base in RIGHT and "far_right" in families:
+        return "right_led_brown", base
+    if base == "far_right" and families & RIGHT:
+        return "brown_led_right", base
+    if families == {"liberal_centre", "green"}:
+        return "centre_green", "centre_green"
+    if len(families) == 1:
+        return ("solid" if base != "right_subtype_unresolved" else "unresolved"), base
+    return "cross_bloc", base
+
+def candidate_styles(active, leader):
+    # Deduplicate family-set states as we go, avoiding exponential enumeration
+    # of identical sets. Leadership candidates are kept separately.
+    lead_options = family_options(leader)
+    states = {(base, frozenset([base])) for base in lead_options}
+    for p in active:
+        if p["party_id"] == leader["party_id"]:
+            continue
+        states = {(base, fams | {option}) for base, fams in states for option in family_options(p)}
+    return {style_for(base, fams) for base, fams in states}
 
 def derive(s):
     validate(s)
@@ -81,21 +114,12 @@ def derive(s):
     families = {f(p) for p in active}
     base = f(leader) if leader else None
     unknown = (not leader or any(p["role"] == "unknown" for p in parties)
-               or "unclassified" in families
                or s["government"]["status"] in {"unknown", "unformed"})
-    if unknown:
-        style = "unresolved"
-    elif base in RIGHT and "far_right" in families:
-        style = "right_led_brown"
-    elif base == "far_right" and families & RIGHT:
-        style = "brown_led_right"
-    elif families == {"liberal_centre", "green"}:
-        style = "centre_green"
-        base = "centre_green"
-    elif len(families) == 1:
-        style = "solid" if base != "right_subtype_unresolved" else "unresolved"
-    else:
-        style = "cross_bloc"
+    possibilities = candidate_styles(active, leader) if not unknown else {("unresolved", base)}
+    possible_styles = {style for style, _ in possibilities}
+    possible_bases = {b for _, b in possibilities}
+    style = next(iter(possible_styles)) if len(possible_styles) == 1 else "unresolved"
+    base = next(iter(possible_bases)) if len(possible_bases) == 1 else None
     # Exact shade is missing for unresolved family; pattern may be known.
     base_hex = PALETTE["party_families"].get(base, {}).get("hex")
     if style == "centre_green":
@@ -121,6 +145,8 @@ def derive(s):
         "pattern": pattern,
         "angle_degrees": angle,
         "participating_families": sorted(families),
+        "possible_styles": sorted(possible_styles),
+        "unresolved_participants": [{"party_id":p["party_id"], "candidates":p["layer_a"].get("candidates", [])} for p in sorted(active,key=lambda a:a["party_id"]) if p["layer_a"]["status"] == "unresolved"],
         "status": s["government"]["status"],
         "seat_basis": s["seat_basis"],
         "precision_attribution": [

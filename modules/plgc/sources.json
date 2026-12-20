@@ -276,5 +276,117 @@
     "url": "https://www.wiley.com/en-gb/the-far-right-today-p-9781509536832",
     "scope": "Supplementary far-right conceptual literature; publication description checked, full-text chapter verification pending",
     "accessed": "2026-12-20"
+  },
+  "MAIR_MUDDE_1998": {
+    "author": "Mair, P. and Mudde, C.",
+    "year": 1998,
+    "title": "The Party Family and Its Study. Annual Review of Political Science 1, 211–229",
+    "url": "https://doi.org/10.1146/annurev.polisci.1.1.211",
+    "scope": "Four classification approaches: origins/sociology, transnational links, policy/ideology, name; origins and ideology assessed in parallel",
+    "accessed": "2026-12-20"
+  },
+  "HARMEL_JANDA_1994": {
+    "author": "Harmel, R. and Janda, K.",
+    "year": 1994,
+    "title": "An Integrated Theory of Party Goals and Party Change. Journal of Theoretical Politics 6(3), 259–287",
+    "url": "https://doi.org/10.1177/0951692894006003001",
+    "scope": "Party change as decisions and potential leadership/faction/external stimuli; no causal claim without evidence",
+    "accessed": "2026-12-20"
+  },
+  "COLLIER_2011": {
+    "author": "Collier, D.",
+    "year": 2011,
+    "title": "Understanding Process Tracing. PS: Political Science & Politics 44(4), 823–830",
+    "url": "https://doi.org/10.1017/S1049096511001429",
+    "scope": "Chronologically sequenced diagnostic evidence and within-case inference",
+    "accessed": "2026-12-20"
+  },
+  "SE_C_HISTORY": {
+    "author": "Centerpartiet",
+    "year": null,
+    "title": "Centerpartiet på 1950-talet",
+    "url": "https://www.centerpartiet.se/om-centerpartiet/centerpartiets-historia/1950-talet",
+    "scope": "Party-authored history: agrarian roots, decentralisation, 1957 name change and stated centre intention; self-report",
+    "accessed": "2026-12-20"
+  },
+  "SE_C_PROGRAM_2013": {
+    "author": "Centerpartiet",
+    "year": 2013,
+    "title": "En hållbar framtid — idéprogram",
+    "url": "https://www.centerpartiet.se/download/18.52cf9dcf1587162ac269f1/1479474373624/Ideprogrammet%202013.pdf",
+    "scope": "Page 18 market economy, lower burdens for enterprises and tax-financed common welfare; official adopted programme",
+    "accessed": "2026-12-20"
+  },
+  "SE_C_TAX_2026": {
+    "author": "Centerpartiet",
+    "year": 2026,
+    "title": "Centerpartiet kräver sänkta skatter för folk och företag",
+    "url": "https://www.centerpartiet.se/nyheter/arkiv-2026/2026-01-30-centerpartiet-kraver-sankta-skatter-for-folk-och-foretag",
+    "scope": "30 January government-support condition and tax commitments; party statement, not actual enactment",
+    "accessed": "2026-12-20"
+  },
+  "SE_L_RENAME": {
+    "author": "Liberalerna",
+    "year": 2015,
+    "title": "Folkpartiet Liberalerna byter namn",
+    "url": "https://www.liberalerna.se/nyheter/folkpartiet-liberalerna-byter-namn",
+    "scope": "Official name-change record, 22 November 2015",
+    "accessed": "2026-12-20"
+  },
+  "SE_L_PROGRAM_2025": {
+    "author": "Liberalerna",
+    "year": 2025,
+    "title": "Liberalernas partiprogram 2025",
+    "url": "https://www.liberalerna.se/wp-content/uploads/liberalernas-partiprogram-2025.pdf",
+    "scope": "Page 39 self-described social liberalism, liberal lineage and social protection/economic freedom commitments",
+    "accessed": "2026-12-20"
+  },
+  "SE_L_TAX_2018": {
+    "author": "Sveriges riksdag",
+    "year": 2018,
+    "title": "Liberalernas budgetmotion 2019, 2018/19:2988",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/liberalernas-budgetmotion-2019_h6022988/html/",
+    "scope": "Party motion for removal of higher marginal income-tax band; not adopted decision on its own",
+    "accessed": "2026-12-20"
+  },
+  "SE_JAN_2019": {
+    "author": "Regeringskansliet",
+    "year": 2019,
+    "title": "Avskaffad övre skiktgräns för statlig inkomstskatt (s.k. värnskatt), Fi2019/02421/S1",
+    "url": "https://www.regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2019/06/avskaffad-ovre-skiktgrans-for-statlig-inkomstskatt-s.k.-varnskatt/",
+    "scope": "19 June government proposal explicitly attributes reform to S, C, L, MP January Agreement; proposal, not passage",
+    "accessed": "2026-12-20"
+  },
+  "SE_TIDO_2022": {
+    "author": "Government Offices of Sweden",
+    "year": 2022,
+    "title": "Statement of Government Policy, 18 October 2022",
+    "url": "https://www.government.se/speeches/2022/10/statement-of-government-policy/",
+    "scope": "M, KD, L cabinet and SD regular parliamentary cooperation; government context not automatic party ideology",
+    "accessed": "2026-12-20"
+  },
+  "SE_L_TAX_2026": {
+    "author": "Liberalerna",
+    "year": 2026,
+    "title": "Liberalerna kräver sänkt inkomstskatt i första budgeten efter valet",
+    "url": "https://www.liberalerna.se/pressmeddelanden/liberalerna-kraver-sankt-inkomstskatt-i-forsta-budgeten-efter-valet",
+    "scope": "23 June party condition for reducing state income tax; also education/research investment, proposal not enactment",
+    "accessed": "2026-12-20"
+  },
+  "SE_SOU29_VOTE1": {
+    "author": "Sveriges riksdag",
+    "year": 2026,
+    "title": "Omröstning 2025/26:SoU29, förslagspunkt 1",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-betankande-202526sou29_hd19sou29p1/",
+    "scope": "26 May recorded party votes, committee proposal vs V reservation: 24 C yes, 16 L yes, 65 M yes",
+    "accessed": "2026-12-20"
+  },
+  "SE_SOU29_VOTE6": {
+    "author": "Sveriges riksdag",
+    "year": 2026,
+    "title": "Omröstning 2025/26:SoU29, förslagspunkt 6",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-betankande-202526sou29_hd19sou29p6/",
+    "scope": "26 May recorded party votes on monitoring/evaluation, C reservation; C 24 no to committee proposal, L 16 yes",
+    "accessed": "2026-12-20"
   }
 }
