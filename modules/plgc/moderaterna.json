@@ -1,0 +1,114 @@
+{
+  "version": "2.0.0",
+  "party_id": "SE:M",
+  "parlgov_id": 657,
+  "ches_party_id": 1605,
+  "ches_country": 16,
+  "ches_family": 2,
+  "survey_wave": 2024,
+  "ches_electionyear": 2022,
+  "as_of": "2026-12-20",
+  "measure_type": "expert_estimate",
+  "source_ids": [
+    "CHES_2024_DATA",
+    "CHES_CODE"
+  ],
+  "metrics": {
+    "lrgen": 7.5789475,
+    "lrecon": 7.8947368,
+    "spendvtax": 8,
+    "deregulation": 8.2666664,
+    "redistribution": 7.3157897,
+    "galtan": 6.4736843,
+    "immigrate_policy": 8.4736843,
+    "multiculturalism": 8.0526314,
+    "civlib_laworder": 8.6999998,
+    "nationalism": 7.0999999,
+    "judicial_independence": 1.125,
+    "executive_power": 5.1666665,
+    "people_v_elite": 0.91666669,
+    "anti_elite_salience": 2.3333333,
+    "environment": 7.5999999,
+    "climate_change": 6.1111112
+  },
+  "assessment": {
+    "ideological_family": "conservative",
+    "family_evidence": "supported",
+    "economic_orientation": "market_right",
+    "economic_orientation_evidence": "supported (2024 expert wave)",
+    "welfare_direction": "mixed/incomplete",
+    "scope_of_policy_examples": "2025–2026 coalition acts and 2026 M programme; not an exhaustive audit, no outcome claim",
+    "right_subtype": "unresolved",
+    "market_right_absence_gate": "not_met",
+    "reformist_right_substantive_gate": "not_met",
+    "precision": {
+      "Pop": "not_supported",
+      "RadH": "not_assessed",
+      "ExtH": "not_assessed",
+      "Fac": "not_assessed"
+    },
+    "review": "single AI-assisted assessment; independent human review pending",
+    "precision_note": "Pop: not supported by the checked evidence; PopuList 4 Sweden list does not include M and CHES representative decision preference and low anti-elite salience are corroborating, not dispositive. RadH/ExtH/Fac: no full qualitative audit; not assessed, no affirmative labels."
+  },
+  "observations": [
+    {
+      "id": "M01",
+      "stage": "historical_family",
+      "source_ids": [
+        "PARLGOV_M"
+      ],
+      "finding": "Conservative party family",
+      "scope": "historical identity"
+    },
+    {
+      "id": "M02",
+      "stage": "expert_position",
+      "source_ids": [
+        "CHES_2024_DATA",
+        "CHES_CODE"
+      ],
+      "finding": "Economic right; tax reduction, deregulation, lower redistribution preferences; traditional/authoritarian cultural orientation, pronounced law-and-order",
+      "scope": "2024 expert estimates, not enactment"
+    },
+    {
+      "id": "M03",
+      "stage": "programme",
+      "source_ids": [
+        "SE_M_2026",
+        "MARPOR_MANUAL"
+      ],
+      "finding": "Health access and elderly-care funding commitments, alongside restrictive immigration and economic policies",
+      "direction": "potential_welfare_maintenance_or_expansion",
+      "scope": "party programme; illustrative code 504, no full MARPOR coding"
+    },
+    {
+      "id": "M04",
+      "stage": "enacted_policy",
+      "source_ids": [
+        "SE_SOU23",
+        "SE_PROP89"
+      ],
+      "finding": "New social services act adopted; prevention and accessibility, possibility of some services without individual assessment",
+      "direction": "potential_access_expansion",
+      "scope": "coalition government and Riksdag; not solely M or measured outcome"
+    },
+    {
+      "id": "M05",
+      "stage": "enacted_policy",
+      "source_ids": [
+        "SE_SOU29"
+      ],
+      "finding": "Activity condition for social assistance with specified exemptions",
+      "direction": "eligibility_conditionality",
+      "scope": "coalition government and Riksdag; not solely M or measured outcome"
+    }
+  ],
+  "result": {
+    "family": "right_subtype_unresolved",
+    "status": "unresolved",
+    "candidates": [
+      "reformist_right",
+      "market_right"
+    ]
+  }
+}

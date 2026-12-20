@@ -1,0 +1,739 @@
+{
+  "schema_version": "2.0.0",
+  "evidence_state": "development fixture; all non-M party assignments provisional, not independently audited; election seat bases, not verified live voting strength",
+  "snapshots": [
+    {
+      "country_code": "BE",
+      "geo_id": "BE",
+      "institution": "federal Chamber of Representatives",
+      "election_id": "BE-2024-06-09",
+      "election_date": "2024-06-09",
+      "as_of": "2026-12-20",
+      "total_seats": 150,
+      "seat_basis": "election_result",
+      "seat_source_ids": [
+        "BE_ELECTION_2024"
+      ],
+      "parties": [
+        {
+          "party_id": "BE:PTB-PVDA",
+          "name": "PTB–PVDA",
+          "seats": 15,
+          "layer_a": {
+            "family": "socialist_left",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "borderline",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024",
+            "POPULIST_4"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:PS",
+          "name": "PS",
+          "seats": 16,
+          "layer_a": {
+            "family": "social_democracy",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:VOORUIT",
+          "name": "Vooruit",
+          "seats": 13,
+          "layer_a": {
+            "family": "social_democracy",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:ECOLO",
+          "name": "Ecolo",
+          "seats": 3,
+          "layer_a": {
+            "family": "green",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:GROEN",
+          "name": "Groen",
+          "seats": 6,
+          "layer_a": {
+            "family": "green",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:DEFI",
+          "name": "DéFI",
+          "seats": 1,
+          "layer_a": {
+            "family": "liberal_centre",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "Provisional social-liberal assignment; corroboration needed.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:LE",
+          "name": "Les Engagés",
+          "seats": 14,
+          "layer_a": {
+            "family": "liberal_centre",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "Humanist centre.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:OPEN-VLD",
+          "name": "Open Vld",
+          "seats": 7,
+          "layer_a": {
+            "family": "liberal_centre",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "Economically market-oriented centre-right liberal family.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:CDV",
+          "name": "CD&V",
+          "seats": 11,
+          "layer_a": {
+            "family": "reformist_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "BE_PARTIES_2024"
+          ],
+          "notes": "Christian democratic; welfare dimension not yet audited.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:MR",
+          "name": "MR",
+          "seats": 20,
+          "layer_a": {
+            "family": "market_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "BE_PARTIES_2024",
+            "BE_MR_2025"
+          ],
+          "notes": "Provisional: market-oriented policy; no claim of absence of welfare reform.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:NVA",
+          "name": "N-VA",
+          "seats": 24,
+          "layer_a": {
+            "family": "market_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "BE_PARTIES_2024",
+            "POPULIST_4",
+            "BE_CABINET_2025"
+          ],
+          "notes": "Provisional: national-conservative, market-oriented. PopuList marks borderline Pop/far-right only 2019–2025; no automatic continuation.",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "BE:VB",
+          "name": "Vlaams Belang",
+          "seats": 20,
+          "layer_a": {
+            "family": "far_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "supported",
+            "RadH": "supported",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "POPULIST_4",
+            "BE_PARTIES_2024"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "BE_CABINET_2025",
+            "BE_CARETAKER_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        }
+      ],
+      "government": {
+        "status": "caretaker",
+        "start": "2025-02-03",
+        "status_since": "2026-12-12",
+        "lead_party_id": "BE:NVA",
+        "leadership_basis": "Prime minister and coalition leadership",
+        "source_ids": [
+          "BE_CABINET_2025",
+          "BE_CARETAKER_2026"
+        ],
+        "regime": "not_assessed",
+        "notes": "Outgoing Arizona cabinet. 82 seats at the election is former cabinet composition, not verified continuing confidence."
+      },
+      "expected": {
+        "cabinet_seats": 82,
+        "support_seats": 0,
+        "far_right_seats": 20,
+        "style": "cross_bloc",
+        "base": "market_right",
+        "status": "caretaker"
+      }
+    },
+    {
+      "country_code": "HU",
+      "geo_id": "HU",
+      "institution": "National Assembly",
+      "election_id": "HU-2026-04-12",
+      "election_date": "2026-04-12",
+      "as_of": "2026-12-20",
+      "total_seats": 199,
+      "seat_basis": "election_result_allocated_to_groups",
+      "seat_source_ids": [
+        "HU_ELECTION_2026",
+        "HU_GROUPS_2026"
+      ],
+      "parties": [
+        {
+          "party_id": "HU:TISZA",
+          "name": "Tisza",
+          "seats": 141,
+          "layer_a": {
+            "family": "reformist_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "HU_ELECTION_2026",
+            "HU_TISZA_2026"
+          ],
+          "notes": "Centre-right; programme gives substantial public-service and redistribution commitments.",
+          "role_source_ids": [
+            "HU_ELECTION_2026",
+            "HU_TISZA_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "HU:KDNP",
+          "name": "KDNP",
+          "seats": 8,
+          "layer_a": {
+            "family": "reformist_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "HU_GROUPS_2026",
+            "HU_ELECTION_2026"
+          ],
+          "notes": "Christian democracy, independent party coding provisional; Fidesz alliance does not itself assign party ideology.",
+          "role_source_ids": [
+            "HU_ELECTION_2026",
+            "HU_TISZA_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "HU:FIDESZ",
+          "name": "Fidesz",
+          "seats": 44,
+          "layer_a": {
+            "family": "far_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "supported",
+            "RadH": "supported",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "POPULIST_4",
+            "HU_GROUPS_2026"
+          ],
+          "notes": "PopuList date-qualifies far-right from 2010.",
+          "role_source_ids": [
+            "HU_ELECTION_2026",
+            "HU_TISZA_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "HU:MHM",
+          "name": "Mi Hazánk",
+          "seats": 6,
+          "layer_a": {
+            "family": "far_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "supported",
+            "RadH": "supported",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "POPULIST_4",
+            "HU_MHM_2025"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "HU_ELECTION_2026",
+            "HU_TISZA_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        }
+      ],
+      "government": {
+        "status": "incumbent",
+        "start": "2026-05-09",
+        "status_since": "2026-05-09",
+        "lead_party_id": "HU:TISZA",
+        "leadership_basis": "Sole cabinet party, prime minister and parliamentary majority",
+        "source_ids": [
+          "HU_ELECTION_2026",
+          "HU_TISZA_2026"
+        ],
+        "regime": "not_assessed",
+        "notes": "No external radical-right support required."
+      },
+      "expected": {
+        "cabinet_seats": 141,
+        "support_seats": 0,
+        "far_right_seats": 50,
+        "style": "solid",
+        "base": "reformist_right",
+        "status": "incumbent"
+      }
+    },
+    {
+      "country_code": "SE",
+      "geo_id": "SE",
+      "institution": "Riksdag",
+      "election_id": "SE-2026-09-13",
+      "election_date": "2026-09-13",
+      "as_of": "2026-12-20",
+      "total_seats": 349,
+      "seat_basis": "election_result",
+      "seat_source_ids": [
+        "SE_ELECTION_2026"
+      ],
+      "parties": [
+        {
+          "party_id": "SE:V",
+          "name": "Vänsterpartiet",
+          "seats": 30,
+          "layer_a": {
+            "family": "socialist_left",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "borderline",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "SE_PARTIES_2026",
+            "POPULIST_4"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:S",
+          "name": "Socialdemokraterna",
+          "seats": 99,
+          "layer_a": {
+            "family": "social_democracy",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "SE_PARTIES_2026"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:MP",
+          "name": "Miljöpartiet",
+          "seats": 22,
+          "layer_a": {
+            "family": "green",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "opposition",
+          "source_ids": [
+            "SE_PARTIES_2026"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:C",
+          "name": "Centerpartiet",
+          "seats": 25,
+          "layer_a": {
+            "family": "liberal_centre",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "SE_PARTIES_2026"
+          ],
+          "notes": "Centre-liberal family; strongly market-oriented economic policy is a separate dimension.",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:L",
+          "name": "Liberalerna",
+          "seats": 19,
+          "layer_a": {
+            "family": "liberal_centre",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "SE_PARTIES_2026"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:KD",
+          "name": "Kristdemokraterna",
+          "seats": 22,
+          "layer_a": {
+            "family": "reformist_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "not_assessed",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "SE_PARTIES_2026"
+          ],
+          "notes": "Provisional Christian-democratic classification.",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:M",
+          "name": "Moderaterna",
+          "seats": 70,
+          "layer_a": {
+            "family": "right_subtype_unresolved",
+            "status": "unresolved",
+            "candidates": [
+              "reformist_right",
+              "market_right"
+            ]
+          },
+          "layer_b": {
+            "Pop": "not_supported",
+            "RadH": "not_assessed",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "cabinet",
+          "source_ids": [
+            "SE_M_2026",
+            "SE_PARTIES_2026",
+            "PARLGOV_M",
+            "CHES_2024_DATA",
+            "CHES_CODE",
+            "SE_SOU29",
+            "SE_SOU23",
+            "SE_PROP89",
+            "POPULIST_4",
+            "MUDDE_2004"
+          ],
+          "notes": "Conservative and market-oriented right supported. Strict absence of substantive welfare reformism not established: mixed programme and government policy evidence. See calibration case.",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        },
+        {
+          "party_id": "SE:SD",
+          "name": "Sverigedemokraterna",
+          "seats": 62,
+          "layer_a": {
+            "family": "far_right",
+            "status": "provisional"
+          },
+          "layer_b": {
+            "Pop": "supported",
+            "RadH": "supported",
+            "ExtH": "not_assessed",
+            "Fac": "not_assessed"
+          },
+          "role": "support",
+          "source_ids": [
+            "POPULIST_4",
+            "SE_CABINET_2026"
+          ],
+          "notes": "",
+          "role_source_ids": [
+            "SE_CABINET_2026",
+            "SE_PROGRAMME_2026"
+          ],
+          "assessed_as_of": "2026-12-20"
+        }
+      ],
+      "government": {
+        "status": "incumbent",
+        "start": "2026-12-04",
+        "status_since": "2026-12-04",
+        "lead_party_id": "SE:M",
+        "leadership_basis": "Prime minister and coalition leadership",
+        "source_ids": [
+          "SE_CABINET_2026",
+          "SE_PROGRAMME_2026"
+        ],
+        "regime": "not_assessed",
+        "notes": "Documented parliamentary dependency on SD; cabinet 136, potential cabinet-plus-support 198, not guaranteed votes."
+      },
+      "expected": {
+        "cabinet_seats": 136,
+        "support_seats": 62,
+        "far_right_seats": 62,
+        "style": "right_led_brown",
+        "base": "right_subtype_unresolved",
+        "status": "incumbent"
+      }
+    }
+  ]
+}

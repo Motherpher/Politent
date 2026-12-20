@@ -1,0 +1,280 @@
+{
+  "BE_ELECTION_2024": {
+    "author": "Belgian Chamber of Representatives",
+    "year": 2024,
+    "title": "Resultaten federale verkiezingen 9 juni 2024",
+    "url": "https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/nl_09_02.pdf",
+    "scope": "Federal lower-house election results; seat counts",
+    "accessed": "2026-12-20"
+  },
+  "BE_PARTIES_2024": {
+    "author": "The Bulletin",
+    "year": 2024,
+    "title": "Elections 2024: What you need to know before voting on 9 June",
+    "url": "https://www.thebulletin.be/elections-2024-what-you-need-know-voting-9-june",
+    "scope": "Party families and programmes; contextual reporting",
+    "accessed": "2026-12-20"
+  },
+  "BE_CABINET_2025": {
+    "author": "N-VA",
+    "year": 2025,
+    "title": "History: an N-VA Prime Minister for the first time",
+    "url": "https://english.n-va.be/history",
+    "scope": "Coalition composition, party self-report",
+    "accessed": "2026-12-20"
+  },
+  "BE_MR_2025": {
+    "author": "MR",
+    "year": 2025,
+    "title": "The MR approves its participation in the Arizona government",
+    "url": "https://www.mr.be/en/actu/news-2/the-mr-approves-its-participation-in-the-arizona-government-a-historic-agreement-to-reform-belgium-475",
+    "scope": "Coalition economic policy, party self-report",
+    "accessed": "2026-12-20"
+  },
+  "BE_CARETAKER_2026": {
+    "author": "AFP",
+    "year": 2026,
+    "title": "Belgian government resigns after budget talks fail",
+    "url": "https://www.afp.com/en/belgian-government-resigns-after-budget-talks-fail",
+    "scope": "Caretaker status 12 December 2026",
+    "accessed": "2026-12-20"
+  },
+  "HU_ELECTION_2026": {
+    "author": "Inter-Parliamentary Union",
+    "year": 2026,
+    "title": "Hungary National Assembly April 2026 election",
+    "url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/",
+    "scope": "Election results and investiture",
+    "accessed": "2026-12-20"
+  },
+  "HU_GROUPS_2026": {
+    "author": "Hungary Today / MTI",
+    "year": 2026,
+    "title": "No Room for Exhausted Politicians in the New Fidesz Parliamentary Group",
+    "url": "https://hungarytoday.hu/no-room-for-exhausted-politicians-in-the-new-fidesz-parliamentary-group/",
+    "scope": "44 Fidesz and 8 KDNP groups, secondary reporting",
+    "accessed": "2026-12-20"
+  },
+  "HU_TISZA_2026": {
+    "author": "OSW Centre for Eastern Studies",
+    "year": 2026,
+    "title": "OSW update. Hungary election, no. 2",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-02-25/osw-update-hungary-election-no-2",
+    "scope": "Tisza election programme; programme rather than implemented outcome",
+    "accessed": "2026-12-20"
+  },
+  "HU_MHM_2025": {
+    "author": "Horváth, A.",
+    "year": 2025,
+    "title": "Hard Euroscepticism in the Shadow of Fidesz: the Our Homeland Movement in Hungary",
+    "url": "https://doi.org/10.5817/PC2025-2-92",
+    "scope": "Radical right populist classification",
+    "accessed": "2026-12-20"
+  },
+  "SE_ELECTION_2026": {
+    "author": "Swedish Election Authority",
+    "year": 2026,
+    "title": "Results of the 2026 elections to the Riksdag and regional and municipal councils",
+    "url": "https://www.val.se/english/election-results/elections-to-the-riksdag-and-regional-and-municipal-councils/election-results-2026",
+    "scope": "Official election seat results",
+    "accessed": "2026-12-20"
+  },
+  "SE_CABINET_2026": {
+    "author": "Zduńczyk, T.",
+    "year": 2026,
+    "title": "Ulf Kristersson's new cabinet in Sweden",
+    "url": "https://pism.pl/publications/ulf-kristerssons-new-cabinet-in-sweden",
+    "scope": "Cabinet and external SD reliance",
+    "accessed": "2026-12-20"
+  },
+  "SE_PROGRAMME_2026": {
+    "author": "Government Offices of Sweden",
+    "year": 2026,
+    "title": "Statement of Government Policy, 4 December 2026",
+    "url": "https://www.government.se/speeches/2026/12/statement-of-government-policy-2026/",
+    "scope": "Official cabinet policy and composition",
+    "accessed": "2026-12-20"
+  },
+  "SE_PARTIES_2026": {
+    "author": "Atlantic Council",
+    "year": 2026,
+    "title": "Your primer on Sweden's upcoming parliamentary elections",
+    "url": "https://www.atlanticcouncil.org/content-series/eye-on-europes-elections/your-primer-on-swedens-upcoming-parliamentary-elections/",
+    "scope": "Political family context; programme discussion",
+    "accessed": "2026-12-20"
+  },
+  "SE_M_2026": {
+    "author": "Moderaterna",
+    "year": 2026,
+    "title": "Valmanifest 2026",
+    "url": "https://moderaterna.se/valmanifest-2026/",
+    "scope": "Party self-report; no proof of absence of welfare policy",
+    "accessed": "2026-12-20"
+  },
+  "POPULIST_4": {
+    "author": "The PopuList",
+    "year": 2026,
+    "title": "The PopuList, version 4.0",
+    "url": "https://popu-list.github.io/Visualizations/table/table.pdf",
+    "scope": "Expert-informed populist/far-right/far-left classifications through May 2026; broad far-right is not automatic ExtH or Fac",
+    "accessed": "2026-12-20"
+  },
+  "POPULIST_METHOD": {
+    "author": "Rooduijn, M. et al.",
+    "year": 2024,
+    "title": "The PopuList: A Database of Populist, Far-Left, and Far-Right Parties Using Expert-Informed Qualitative Comparative Classification (EiQCC)",
+    "url": "https://doi.org/10.1017/S0007123423000431",
+    "scope": "Methodology",
+    "accessed": "2026-12-20"
+  },
+  "CHES": {
+    "author": "Chapel Hill Expert Survey",
+    "year": null,
+    "title": "CHES-Europe",
+    "url": "https://www.chesdata.eu/ches-europe/",
+    "scope": "Official series landing page; 2024 data extracted for M in calibration case",
+    "accessed": "2026-12-20"
+  },
+  "PARLGOV_CODE": {
+    "author": "Döring, H., Huber, C. and Manow, P.",
+    "year": null,
+    "title": "ParlGov codebook",
+    "url": "https://www.parlgov.org/data/codebook.pdf",
+    "scope": "Party family, election, cabinet and support coding; terminology and structural schema",
+    "accessed": "2026-12-20"
+  },
+  "PARLGOV_M": {
+    "author": "ParlGov",
+    "year": null,
+    "title": "Sweden: Moderate Party, ID 657",
+    "url": "https://parlgov.fly.dev/data/parties/swe/657/",
+    "scope": "Recorded conservative family; historical family is not a time-varying policy estimate",
+    "accessed": "2026-12-20"
+  },
+  "CHES_ARTICLE": {
+    "author": "Rovny, J., Polk, J., Bakker, R., Hooghe, L., Jolly, S., Marks, G., Steenbergen, M. and Vachudova, M. A.",
+    "year": 2025,
+    "title": "The 2024 Chapel Hill Expert Survey on political party positioning in Europe: Twenty-five years of party positional data. Electoral Studies, 97",
+    "url": "https://doi.org/10.1016/j.electstud.2025.102981",
+    "scope": "Expert survey architecture and political dimensions",
+    "accessed": "2026-12-20"
+  },
+  "CHES_CODE": {
+    "author": "CHES",
+    "year": 2025,
+    "title": "1999–2024 CHES trend file codebook",
+    "url": "https://static1.squarespace.com/static/5975c9bfdb29d6a05c65209b/t/69164271dd1c397ad902243a/1763066481117/1999-2024_CHES_codebook.pdf",
+    "scope": "Variable anchors; 2024 people versus elite, judicial independence and anti-elite salience",
+    "accessed": "2026-12-20"
+  },
+  "CHES_2024_DATA": {
+    "author": "CHES",
+    "year": 2024,
+    "title": "CHES 2024 final v2 dataset (2024 wave)",
+    "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+    "scope": "Country 16, party_id 1605, M; retrieved through a byte-identical mirror and checked against official release asset digest",
+    "accessed": "2026-12-20",
+    "integrity": {
+      "sha256": "1c1ec0532afa2a0a13317122cbbe40eb9ff35425191892d1fff24fbef6acc6a8",
+      "official_release_metadata": "https://api.github.com/repos/chesdata/chesdata.github.io/releases/tags/ches-europe",
+      "mirror": "https://github.com/cornelius-erfort/agents-in-research/blob/main/examples/parties/data/raw/CHES_2024_final_v2.csv",
+      "asset_id": 501619498
+    }
+  },
+  "MARPOR_MANUAL": {
+    "author": "Manifesto Project",
+    "year": 2026,
+    "title": "Manifesto Coding Instructions, 5th re-re-revised edition",
+    "url": "https://tools.manifesto.wzb.eu/down/papers/handbook_2026_version_5.pdf",
+    "scope": "Quasi-sentence policy content classification, notably 401/402/403/405/503/504/505/506/507; illustrative mappings only",
+    "accessed": "2026-12-20"
+  },
+  "PIERSON_1996": {
+    "author": "Pierson, P.",
+    "year": 1996,
+    "title": "The New Politics of the Welfare State. World Politics, 48(2), 143–179",
+    "url": "https://doi.org/10.1353/wp.1996.0004",
+    "scope": "Welfare retrenchment vs expansion; political institutional context",
+    "accessed": "2026-12-20"
+  },
+  "OECD_SOCX": {
+    "author": "OECD",
+    "year": null,
+    "title": "Social Expenditure Database (SOCX)",
+    "url": "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html",
+    "scope": "Comparable programme-level social expenditure; public/private financing distinction, not a party ideology score",
+    "accessed": "2026-12-20"
+  },
+  "MUDDE_2004": {
+    "author": "Mudde, C.",
+    "year": 2004,
+    "title": "The Populist Zeitgeist. Government and Opposition, 39(4), 541–563",
+    "url": "https://doi.org/10.1111/j.1477-7053.2004.00135.x",
+    "scope": "Populism as ideational concept, not a point on left–right scale",
+    "accessed": "2026-12-20"
+  },
+  "MUDDE_2007": {
+    "author": "Mudde, C.",
+    "year": 2007,
+    "title": "Populist Radical Right Parties in Europe, chapter 6",
+    "url": "https://www.cambridge.org/core/books/abs/populist-radical-right-parties-in-europe/populist-radical-right-democracy/8FD7C41B3BDC2BA410C6A0AFD25894F9",
+    "scope": "Nativism, authoritarianism, populism; procedural versus liberal democracy distinction",
+    "accessed": "2026-12-20"
+  },
+  "GRIFFIN_2012": {
+    "author": "Griffin, R.",
+    "year": 2012,
+    "title": "Studying Fascism in a Postfascist Age. Fascism, 1(1), 1–17",
+    "url": "https://doi.org/10.1163/221162512X623601",
+    "scope": "Revolutionary ultranationalism and myth of national regeneration; contested but established framework",
+    "accessed": "2026-12-20"
+  },
+  "ROW_2018": {
+    "author": "Lührmann, A., Tannenberg, M. and Lindberg, S. I.",
+    "year": 2018,
+    "title": "Regimes of the World (RoW). Politics and Governance, 6(1), 60–77",
+    "url": "https://doi.org/10.17645/pag.v6i1.1214",
+    "scope": "Regime classification: closed and electoral autocracies, electoral and liberal democracies; not orientation",
+    "accessed": "2026-12-20"
+  },
+  "ANARCHISM_SEP": {
+    "author": "Stanford Encyclopedia of Philosophy",
+    "year": null,
+    "title": "Anarchism",
+    "url": "https://plato.stanford.edu/entries/anarchism/",
+    "scope": "Political authority and legitimacy of the state; distinct from welfare or left-right position",
+    "accessed": "2026-12-20"
+  },
+  "SE_SOU29": {
+    "author": "Sveriges riksdag",
+    "year": 2026,
+    "title": "Aktivitetskrav för mottagare av försörjningsstöd, 2025/26:SoU29",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/aktivitetskrav-for-mottagare-av-forsorjningsstod_hd01sou29/",
+    "scope": "Decision 26 May 2026; new eligibility conditionality from 1 July 2026; exceptions; coalition decision",
+    "accessed": "2026-12-20"
+  },
+  "SE_SOU23": {
+    "author": "Sveriges riksdag",
+    "year": 2025,
+    "title": "En förebyggande socialtjänstlag, 2024/25:SoU23",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-forebyggande-socialtjanstlag-for-okade_hc01sou23/",
+    "scope": "Decision 20 May 2025 to adopt new social services law; coalition decision",
+    "accessed": "2026-12-20"
+  },
+  "SE_PROP89": {
+    "author": "Sveriges regering",
+    "year": 2025,
+    "title": "En förebyggande socialtjänstlag, prop. 2024/25:89",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/en-forebyggande-socialtjanstlag-for-okade_hc0389/html/",
+    "scope": "Proposed prevention, accessibility, planning, and optional services without individual needs assessment; coalition proposal",
+    "accessed": "2026-12-20"
+  },
+  "MUDDE_2019": {
+    "author": "Mudde, C.",
+    "year": 2019,
+    "title": "The Far Right Today",
+    "url": "https://www.wiley.com/en-gb/the-far-right-today-p-9781509536832",
+    "scope": "Supplementary far-right conceptual literature; publication description checked, full-text chapter verification pending",
+    "accessed": "2026-12-20"
+  }
+}
