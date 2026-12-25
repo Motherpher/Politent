@@ -52,8 +52,9 @@ Politent does **not** claim to replace the established models it uses. Its contr
 
 - [Flätan som tovades — archived historical report (2025) and provenance](docs/research/flatan-som-tovades/README.md).
 - [Staged research brief for a new Politent report](docs/research/flatan-som-tovades/RESEARCH_BRIEF.md).
+- [Austerity — foundational deep research programme v1.0](docs/research/austerity/RESEARCH_PROGRAMME.md), staged for comparative research using 7ALeveln and Penta Helix.
 
-These are research artefacts and a proposed study, not validation of the Politent core or the PLGC development candidate.
+These are research artefacts and proposed studies, not validation of the Politent core or the PLGC development candidate.
 
 ## What is synthetic in Politent?
 
